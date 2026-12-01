@@ -213,6 +213,66 @@ try {
   assertOmits("SpotifyTap params", tap.parsed.blob, "fbclid");
   summary.push({ event: "Lead", cd: lead.parsed.cd }, { event: "SpotifyTap", cd: tap.parsed.cd, opened: spotifyTap.click.opened });
 
+  const followResult = await send("Runtime.evaluate", {
+    expression: `(() => {
+      const a = document.querySelector("p.follow a");
+      if (!a) return JSON.stringify({ error: "missing follow link" });
+      const text = (a.textContent || "").replace(/\\s+/g, " ").trim();
+      const wouldCount = text === "Listen on Spotify" || a.getAttribute("data-tap") === "SpotifyTap" || a.getAttribute("data-lp-event") === "spotify";
+      const calls = [];
+      const orig = window.fbq;
+      window.fbq = function () { calls.push(Array.prototype.slice.call(arguments).map((arg) => typeof arg === "function" ? "fn" : arg)); };
+      document.addEventListener("click", function stop(event) {
+        const link = event.target && event.target.closest ? event.target.closest("p.follow a") : null;
+        if (link) event.preventDefault();
+      }, true);
+      a.click();
+      window.fbq = orig;
+      return JSON.stringify({
+        text,
+        href: a.href,
+        target: a.getAttribute("target"),
+        rel: a.getAttribute("rel"),
+        dataTap: a.getAttribute("data-tap"),
+        lpEvent: a.getAttribute("data-lp-event"),
+        wouldCount,
+        calls
+      });
+    })()`,
+    returnByValue: true
+  });
+  const follow = JSON.parse(followResult.result.value);
+  if (follow.error) throw new Error(follow.error);
+  if (follow.text !== "Follow on Spotify") throw new Error("follow label changed: " + follow.text);
+  if (follow.href !== "https://open.spotify.com/artist/5qoC4NXvjfV3cylbXALzV3") throw new Error("follow href changed: " + follow.href);
+  if (follow.target !== "_blank" || follow.rel !== "noopener") throw new Error("follow link does not match music-link targets: " + JSON.stringify(follow));
+  if (follow.dataTap || follow.lpEvent || follow.wouldCount || follow.calls.length) {
+    throw new Error("follow link fired a conversion: " + JSON.stringify(follow));
+  }
+  await send("Emulation.setUserAgentOverride", {
+    userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  });
+  const phoneFollowResult = await send("Runtime.evaluate", {
+    expression: `(() => {
+      const a = document.querySelector("p.follow a");
+      const calls = [];
+      const orig = window.fbq;
+      window.fbq = function () { calls.push(Array.prototype.slice.call(arguments)[0]); };
+      a.click();
+      window.fbq = orig;
+      return JSON.stringify({ target: a.getAttribute("target"), calls });
+    })()`,
+    returnByValue: true
+  });
+  const phoneFollow = JSON.parse(phoneFollowResult.result.value);
+  if (phoneFollow.target !== null || phoneFollow.calls.length) {
+    throw new Error("phone follow link opened a new window or fired a conversion: " + JSON.stringify(phoneFollow));
+  }
+  await send("Emulation.setUserAgentOverride", {
+    userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  });
+  summary.push({ event: "Follow link", href: follow.href, calls: follow.calls, phoneTarget: phoneFollow.target });
+
   const appleTap = await click('a[data-tap="AppleTap"]');
   if (!appleTap.click.href.includes("i=6820767051") || !appleTap.click.opened.some((href) => href.includes("i=6820767051") && href.includes("/6820767050"))) {
     throw new Error("Apple href changed: " + JSON.stringify(appleTap.click));
