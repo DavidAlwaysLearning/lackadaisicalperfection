@@ -172,6 +172,24 @@ test("the three landing pages keep their store URLs and send parameters", () => 
   }
 });
 
+test("the spotify follow line is a plain artist link under the listen buttons", () => {
+  const html = read("spotify/index.html");
+  const buttons = html.indexOf('<div class="listen-actions">');
+  const followAt = html.indexOf('<p class="follow">');
+  const cover = html.indexOf("<picture>");
+  assert.ok(buttons !== -1 && followAt > buttons && (cover === -1 || followAt < cover));
+  const follow = html.slice(followAt, html.indexOf("</p>", followAt));
+  assert.equal(follow.includes("If you'd like to hear the album when it comes out on 8 January, following me on Spotify is the kindest thing you can do."), true);
+  assert.equal(follow.includes("—"), false);
+  assert.equal(follow.includes('href="https://open.spotify.com/artist/5qoC4NXvjfV3cylbXALzV3"'), true);
+  assert.equal(follow.includes('target="_blank"'), true);
+  assert.equal(follow.includes('rel="noopener"'), true);
+  assert.equal(follow.includes(">Follow on Spotify</a>"), true);
+  assert.equal(follow.includes("data-tap"), false);
+  assert.equal(follow.includes("data-lp-event"), false);
+  assert.equal(follow.includes("Listen on Spotify"), false);
+});
+
 test("Tapestry and Luminescent stay free of the title single's ids", () => {
   const html = read("tapestry-of-whispers/index.html");
   assert.equal(html.includes("listen-params.js"), false);
