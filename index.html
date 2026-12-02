@@ -362,6 +362,47 @@
     color: var(--mute);
     font-size: 0.95rem;
   }
+  .film {
+    max-width: 38rem;
+    margin: 36px auto 32px;
+  }
+  .film-note {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.2rem;
+    margin: 0 0 16px;
+  }
+  .film-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #0e0a08;
+  }
+  .film-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .film .chapters {
+    margin: 10px 0 0;
+    color: var(--mute);
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+  .film .chapters a {
+    color: var(--glow);
+    text-decoration: none;
+  }
+  .film .chapters a:hover { text-decoration: underline; }
+  .film .chapters a:focus { outline: none; }
+  .film .chapters a:focus-visible {
+    outline: 2px solid var(--glow);
+    outline-offset: 3px;
+  }
   @media (max-width: 520px) {
     .single-card .row { gap: 14px; padding: 12px; }
     .single-card img { width: 76px; height: 76px; }
@@ -419,7 +460,7 @@ src="https://www.facebook.com/tr?id=257777058255900&ev=PageView&noscript=1"
         <div class="single-copy">
           <h2 id="lackadaisical-single-title">Lackadaisical Perfection</h2>
           <p>The latest single, out now.</p>
-          <p class="stores"><a href="https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky" target="_blank" rel="noopener">Spotify</a> · <a href="https://music.apple.com/us/album/lackadaisical-perfection-single/6820767050?i=6820767051&amp;ls=1" target="_blank" rel="noopener">Apple Music</a> · <a href="https://music.amazon.com/albums/B0HMFT7TCJ" target="_blank" rel="noopener">Amazon Music</a></p>
+          <p class="stores"><a href="https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky" target="_blank" rel="noopener">Spotify</a> · <a href="https://music.apple.com/us/album/lackadaisical-perfection-single/6820767050?i=6820767051&amp;ls=1" target="_blank" rel="noopener">Apple Music</a> · <a href="https://music.amazon.com/albums/B0HMFT7TCJ" target="_blank" rel="noopener">Amazon Music</a> · <a href="https://youtu.be/krvgd41u-Zw" target="_blank" rel="noopener">Watch</a></p>
           <p class="more"><a href="/scores/lackadaisical-perfection-chords/">Piano score</a></p>
         </div>
       </div>
@@ -448,6 +489,14 @@ src="https://www.facebook.com/tr?id=257777058255900&ev=PageView&noscript=1"
     </section>
   </div>
   <p class="album-when">Album · January 8, 2027</p>
+
+  <section class="film" aria-label="A little film">
+    <p class="film-note">Four of the new pieces, each with its own little film.</p>
+    <div class="film-frame">
+      <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/JPILhP0ESf0?rel=0&amp;playsinline=1" title="Beautiful Piano Music, 17 Minutes in Four Stories | Lackadaisical Perfection" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="chapters"><a href="https://youtu.be/JPILhP0ESf0?t=0" target="_blank" rel="noopener">Lackadaisical Perfection (0:00)</a> · <a href="https://youtu.be/JPILhP0ESf0?t=166" target="_blank" rel="noopener">Luminescent Dreams (2:46)</a> · <a href="https://youtu.be/JPILhP0ESf0?t=460" target="_blank" rel="noopener">Malbec Silence (7:40)</a> · <a href="https://youtu.be/JPILhP0ESf0?t=895" target="_blank" rel="noopener">Tapestry of Whispers (14:55)</a></p>
+  </section>
 
   <p class="label" id="pieces">The pieces</p>
   <ol class="tracks">
