@@ -4,7 +4,7 @@
 (function () {
   var stores = ["open.spotify.com", "music.apple.com", "music.amazon.com", "music.youtube.com"];
   var redirects = ["/spotify/", "/apple/", "/amazon/", "/youtube-music/"];
-  /* David's YouTube channel (not single videos): opens the app on phones like the stores. */
+  /* David's YouTube channel, and single videos, open on phones like the stores. */
   var channels = ["/channel/ucdqz1e9ur4phyneylnmjdg", "/@melodicsubtlety", "/@relaxinginstrumentalvideos"];
 
   function isChannel(url) {
@@ -15,6 +15,16 @@
       if (path === channels[i] || path.indexOf(channels[i] + "/") === 0) return true;
     }
     return false;
+  }
+
+  /* youtu.be, youtube.com/watch, and the privacy-enhanced embed host. */
+  function isVideo(url) {
+    var host = url.hostname.toLowerCase().replace(/^(www|m)\./, "");
+    if (host === "youtu.be") return /^\/[A-Za-z0-9_-]{11}$/.test(url.pathname);
+    if (host !== "youtube.com" && host !== "youtube-nocookie.com") return false;
+    var path = url.pathname.replace(/\/+$/, "");
+    if (path.toLowerCase() === "/watch") return !!url.searchParams.get("v");
+    return /^\/(?:embed|shorts|live)\/[A-Za-z0-9_-]{11}$/i.test(path);
   }
 
   function isPhone() {
@@ -31,7 +41,7 @@
     try { url = new URL(raw, location.href); } catch (err) { return false; }
     var host = url.hostname.toLowerCase();
     if (stores.indexOf(host) !== -1) return true;
-    if (isChannel(url)) return true;
+    if (isChannel(url) || isVideo(url)) return true;
     if (url.origin !== location.origin) return false;
     var path = url.pathname.replace(/index\.html$/, "");
     if (path.charAt(path.length - 1) !== "/") path += "/";
