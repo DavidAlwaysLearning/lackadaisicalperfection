@@ -253,6 +253,21 @@
     letter-spacing: 0.01em;
   }
   .piece .spec { text-align: center; color: var(--glow); font-size: 0.82rem; letter-spacing: 0.04em; margin: 0.35rem 0 0.6rem; }
+  /* Literal --glow and --ink. Safari drops a custom property on :visited and leaves the browser purple. */
+  .piece .spec a:link,
+  .piece .spec a:visited,
+  .piece .spec a:hover,
+  .piece .spec a:focus,
+  .piece .spec a:active {
+    color: #e0b24a;
+    text-decoration: underline;
+    text-decoration-color: #e0b24a;
+    text-underline-offset: 0.22em;
+  }
+  .piece .spec a:hover {
+    color: #f4ead6;
+    text-decoration-color: #f4ead6;
+  }
   .piece .blurb { text-align: center; color: var(--ink); margin: 0 auto 1.6rem; max-width: 34rem; }
   .editions { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 3rem; }
   .piece .title, .score .title { display: flex; align-items: center; justify-content: center; gap: 0.6rem; margin: 0 0 0.3rem; }
