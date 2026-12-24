@@ -113,6 +113,63 @@ figure.cover img {
   font-size: 0.92rem;
 }
 .back { margin-top: 1.75rem; }
+.signup {
+  text-align: center;
+  color: var(--mute);
+  font-size: 0.92rem;
+  margin: 1.5rem 0 0;
+}
+.signup a,
+.about a {
+  color: var(--glow);
+  text-decoration: none;
+}
+.signup a:hover,
+.about a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.signup a:focus-visible,
+.about a:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.about {
+  margin-top: 3.25rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.about h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin: 2.25rem 0 0.5rem;
+  color: var(--ink);
+}
+.about h2:first-child { margin-top: 0; }
+.about h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin: 1.4rem 0 0.25rem;
+  color: var(--ink);
+}
+.about p,
+.about li { margin: 0 0 0.6rem; }
+.about ul { margin: 0.4rem 0 0.6rem; padding-left: 1.25rem; }
+.about dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.25rem;
+  margin: 0.5rem 0 0;
+}
+.about dt { color: var(--mute); }
+.about dd { margin: 0; }
+@media (max-width: 420px) {
+  .about dl { grid-template-columns: 1fr; gap: 0 0; }
+  .about dd { margin-bottom: 0.5rem; }
+}
 footer {
   text-align: center;
   color: var(--mute);
