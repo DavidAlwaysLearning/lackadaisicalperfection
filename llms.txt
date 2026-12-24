@@ -39,6 +39,19 @@ Other pieces on that page, with their own song links:
 
 For fans of Ludovico Einaudi, Yiruma and Joep Beving. Terms: free for personal use, teaching and performing. Please don't resell or redistribute.
 
+## Other albums
+- [Piano Reveries and Phantasies](https://pianoreveries.com/)
+- [Piano In Colors](https://pianoincolors.com/)
+- [Clean Calm Piano](https://cleancalmpiano.com/)
+- [Melodic Subtlety](https://melodicsubtlety.com/)
+- [Tantalizing Proof](https://tantalizingproof.com/)
+- [Smitten with the Muses](https://smittenwiththemuses.com/)
+- [Where In The World Is Diane](https://whereintheworldisdiane.com/)
+
+## Catalog
+- [All eight albums by David Rivera, machine-readable](https://lackadaisicalperfection.com/catalog.json)
+- [Full catalog in plain text](https://lackadaisicalperfection.com/llms-full.txt)
+
 ## Also
 - [David Rivera on Spotify](https://open.spotify.com/artist/5qoC4NXvjfV3cylbXALzV3)
 - [David Rivera on Apple Music](https://music.apple.com/us/artist/david-rivera/1325691064)
