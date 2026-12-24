@@ -1,0 +1,1231 @@
+{
+  "composer": {
+    "name": "David Rivera",
+    "@id": "https://lackadaisicalperfection.com/about/#david-rivera",
+    "sameAs": [
+      "https://open.spotify.com/artist/5qoC4NXvjfV3cylbXALzV3",
+      "https://music.apple.com/us/artist/david-rivera/1325691064",
+      "https://music.amazon.com/artists/B0HJF4T4QZ",
+      "https://x.com/melodicsubtlety",
+      "https://www.facebook.com/pianoincolors",
+      "https://www.instagram.com/pianodavid1492/",
+      "https://www.pandora.com/artist/david-rivera/ARXtg47gfjlv3nJ",
+      "https://www.youtube.com/@melodicsubtlety",
+      "https://lackadaisicalperfection.com/",
+      "https://pianoreveries.com/",
+      "https://pianoincolors.com/",
+      "https://cleancalmpiano.com/",
+      "https://melodicsubtlety.com/",
+      "https://tantalizingproof.com/",
+      "https://smittenwiththemuses.com/",
+      "https://whereintheworldisdiane.com/"
+    ]
+  },
+  "albums": [
+    {
+      "name": "Lackadaisical Perfection",
+      "url": "https://lackadaisicalperfection.com/",
+      "listeningMoment": "Piano for late-night writing",
+      "datePublished": "2027-01-08",
+      "note": "The full album is out 8 January 2027. Three singles are out now. The other eight pieces do not have store links yet."
+    },
+    {
+      "name": "Piano Reveries and Phantasies",
+      "url": "https://pianoreveries.com/",
+      "spotify": "https://open.spotify.com/album/3Yo4sk9QOR7ToSO01Wn72U",
+      "appleMusic": "https://music.apple.com/us/album/piano-reveries-and-phantasies/1034879736",
+      "amazonMusic": "https://music.amazon.com/albums/B014LUOTLU",
+      "listeningMoment": "For an evening with a book",
+      "datePublished": "2015"
+    },
+    {
+      "name": "Piano In Colors",
+      "url": "https://pianoincolors.com/",
+      "spotify": "https://open.spotify.com/album/28GABnzs8i3YUtlWuWz3g3",
+      "appleMusic": "https://music.apple.com/us/album/piano-in-colors-beautiful-melodies/264461603",
+      "amazonMusic": "https://music.amazon.com/albums/B001A3CHW0",
+      "listeningMoment": "For a rainy afternoon or a slow Sunday",
+      "datePublished": "2007"
+    },
+    {
+      "name": "Clean Calm Piano",
+      "url": "https://cleancalmpiano.com/",
+      "spotify": "https://open.spotify.com/album/0KD95YpNKPaDFf7gcsVfus",
+      "appleMusic": "https://music.apple.com/us/album/clean-calm-piano/409062605",
+      "amazonMusic": "https://music.amazon.com/albums/B004FZR9SC",
+      "listeningMoment": "For a quiet morning of desk work",
+      "datePublished": "2010"
+    },
+    {
+      "name": "Melodic Subtlety",
+      "url": "https://melodicsubtlety.com/",
+      "spotify": "https://open.spotify.com/album/7qFcZNLdry5TB8SFrY4wGS",
+      "appleMusic": "https://music.apple.com/us/album/melodic-subtlety-solo-piano/211036753",
+      "amazonMusic": "https://music.amazon.com/albums/B0012MBXHY",
+      "listeningMoment": "For an evening at the desk, with books and notes",
+      "datePublished": "2006"
+    },
+    {
+      "name": "Tantalizing Proof",
+      "url": "https://tantalizingproof.com/",
+      "spotify": "https://open.spotify.com/album/173uC2kSkK7W2FkgS00CmB",
+      "appleMusic": "https://music.apple.com/us/album/tantalizing-proof/312989854",
+      "amazonMusic": "https://music.amazon.com/albums/B00270AQC8",
+      "listeningMoment": "Piano pieces for a long drive",
+      "datePublished": "2009"
+    },
+    {
+      "name": "Smitten with the Muses",
+      "url": "https://smittenwiththemuses.com/",
+      "spotify": "https://open.spotify.com/album/4dFca0jJcTbgbZEPO2EU0A",
+      "appleMusic": "https://music.apple.com/us/album/smitten-with-the-muses/839652860",
+      "amazonMusic": "https://music.amazon.com/albums/B00IZGE5PM",
+      "listeningMoment": "Piano pieces for morning coffee",
+      "datePublished": "2014"
+    },
+    {
+      "name": "Where In The World Is Diane",
+      "url": "https://whereintheworldisdiane.com/",
+      "spotify": "https://open.spotify.com/album/3QGENnD5tWzEkXjthegsV9",
+      "appleMusic": "https://music.apple.com/us/album/where-in-the-world-is-diane/505482468",
+      "amazonMusic": "https://music.amazon.com/albums/B007D8B6XW",
+      "listeningMoment": "Piano pieces for travel",
+      "datePublished": "2012"
+    }
+  ],
+  "tracks": [
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 1,
+      "title": "Anxious Tranquility",
+      "duration": "PT2M38S",
+      "isrc": "USX9P2670844"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 2,
+      "title": "Tapestry of Whispers",
+      "duration": "PT2M28S",
+      "isrc": "USX9P2653328",
+      "spotify": "https://open.spotify.com/track/5EEBYde0Cn459esR9Kohjn",
+      "appleMusic": "https://music.apple.com/us/album/tapestry-of-whispers/6820663406?i=6820663407",
+      "amazonMusic": "https://music.amazon.com/albums/B0HMFN2M3T",
+      "songPage": "https://lackadaisicalperfection.com/tapestry-of-whispers/",
+      "scorePage": "https://lackadaisicalperfection.com/scores/tapestry-of-whispers-chords/",
+      "youtube": [
+        "https://youtu.be/qoK6yj5SjIA",
+        "https://youtu.be/M4foGOqVdyU"
+      ]
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 3,
+      "title": "Epic Voyage",
+      "duration": "PT3M28S",
+      "isrc": "USX9P2670845"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 4,
+      "title": "Malbec Silence",
+      "duration": "PT7M13S",
+      "isrc": "USX9P2670846"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 5,
+      "title": "Mellowitude in Three",
+      "duration": "PT2M14S",
+      "isrc": "USX9P2670847"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 6,
+      "title": "Fugacious Eternity",
+      "duration": "PT5M12S",
+      "isrc": "USX9P2670848"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 7,
+      "title": "Drops of Hesitation",
+      "duration": "PT3M44S",
+      "isrc": "USX9P2670849"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 8,
+      "title": "Absurd Expectation",
+      "duration": "PT1M59S",
+      "isrc": "USX9P2670850"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 9,
+      "title": "Lackadaisical Perfection",
+      "duration": "PT2M44S",
+      "isrc": "USX9P2662265",
+      "spotify": "https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky",
+      "appleMusic": "https://music.apple.com/us/album/lackadaisical-perfection/6820767050?i=6820767051",
+      "amazonMusic": "https://music.amazon.com/albums/B0HMFT7TCJ",
+      "scorePage": "https://lackadaisicalperfection.com/scores/lackadaisical-perfection-chords/",
+      "youtube": [
+        "https://youtu.be/krvgd41u-Zw"
+      ]
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 10,
+      "title": "Fortuitous Discovery",
+      "duration": "PT3M39S",
+      "isrc": "USX9P2670851"
+    },
+    {
+      "album": "Lackadaisical Perfection",
+      "position": 11,
+      "title": "Luminescent Dreams",
+      "duration": "PT4M38S",
+      "isrc": "USX9P2637038",
+      "spotify": "https://open.spotify.com/track/6Ye477sEzcJg1T6HR0LpRO",
+      "appleMusic": "https://music.apple.com/us/album/luminescent-dreams/6818323895?i=6818323896",
+      "amazonMusic": "https://music.amazon.com/albums/B0HLRPB1WJ",
+      "scorePage": "https://lackadaisicalperfection.com/scores/luminescent-dreams-chords/",
+      "youtube": [
+        "https://youtu.be/r50E7jmCO2k"
+      ]
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 1,
+      "title": "Leaf On a Journey Through Time",
+      "duration": "PT3M57S",
+      "isrc": "QM9AA1550103",
+      "spotify": "https://open.spotify.com/track/6OMVtD6QmuCJpG10ylOoUi",
+      "appleMusic": "https://music.apple.com/us/album/leaf-on-a-journey-through-time/1034879736?i=1034879739"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 2,
+      "title": "A Pondering Spider Weaves",
+      "duration": "PT5M13S",
+      "isrc": "QM9AA1550104",
+      "spotify": "https://open.spotify.com/track/5fM7Sv3dSvuaFS2ceFtzRL",
+      "appleMusic": "https://music.apple.com/us/album/a-pondering-spider-weaves/1034879736?i=1034879740"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 3,
+      "title": "Song of the Grasshopper",
+      "duration": "PT3M11S",
+      "isrc": "QM9AA1550105",
+      "spotify": "https://open.spotify.com/track/5ZTrnzqa8ObsnNG4ccNvoV",
+      "appleMusic": "https://music.apple.com/us/album/song-of-the-grasshopper/1034879736?i=1034879741",
+      "scorePage": "https://lackadaisicalperfection.com/scores/song-of-the-grasshopper-chords/"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 4,
+      "title": "Beetle in Slow Motion",
+      "duration": "PT3M0S",
+      "isrc": "QM9AA1550106",
+      "spotify": "https://open.spotify.com/track/6SV1XyyoMLYfqXyZbOPJfC",
+      "appleMusic": "https://music.apple.com/us/album/beetle-in-slow-motion/1034879736?i=1034879742"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 5,
+      "title": "Meditating Mantis",
+      "duration": "PT3M46S",
+      "isrc": "QM9AA1550107",
+      "spotify": "https://open.spotify.com/track/0kAD47GBeP76xOrxzqYinZ",
+      "appleMusic": "https://music.apple.com/us/album/meditating-mantis/1034879736?i=1034879743"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 6,
+      "title": "Flowers Sneezing",
+      "duration": "PT2M37S",
+      "isrc": "QM9AA1550108",
+      "spotify": "https://open.spotify.com/track/5JvBc0dExPjpigt9BqJT4Y",
+      "appleMusic": "https://music.apple.com/us/album/flowers-sneezing/1034879736?i=1034879744"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 7,
+      "title": "Dance of the Ant",
+      "duration": "PT3M47S",
+      "isrc": "QM9AA1550109",
+      "spotify": "https://open.spotify.com/track/0WnLfUFgZYG4vzeKVlmZZu",
+      "appleMusic": "https://music.apple.com/us/album/dance-of-the-ant/1034879736?i=1034879745"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 8,
+      "title": "Twisting Trail",
+      "duration": "PT3M16S",
+      "isrc": "QM9AA1550110",
+      "spotify": "https://open.spotify.com/track/4osw45aXP4wE8rl8R2nGG0",
+      "appleMusic": "https://music.apple.com/us/album/twisting-trail/1034879736?i=1034879746"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 9,
+      "title": "Delicious Sunset",
+      "duration": "PT3M4S",
+      "isrc": "QM9AA1550111",
+      "spotify": "https://open.spotify.com/track/5kM3ORryrvJ7d2BitAWxoa",
+      "appleMusic": "https://music.apple.com/us/album/delicious-sunset/1034879736?i=1034879751"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 10,
+      "title": "Om Provisation",
+      "duration": "PT7M58S",
+      "isrc": "QM9AA1550112",
+      "spotify": "https://open.spotify.com/track/025xinS2zIytaqG1en6tbM",
+      "appleMusic": "https://music.apple.com/us/album/om-provisation/1034879736?i=1034879760"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 11,
+      "title": "Enchanted Forest",
+      "duration": "PT3M28S",
+      "isrc": "QM9AA1550113",
+      "spotify": "https://open.spotify.com/track/71v2jDWZNOKzUa4jhml2DS",
+      "appleMusic": "https://music.apple.com/us/album/enchanted-forest/1034879736?i=1034879763"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 12,
+      "title": "First Light",
+      "duration": "PT4M22S",
+      "isrc": "QM9AA1550114",
+      "spotify": "https://open.spotify.com/track/1iVgcD1YBevq6Kkfb2Jgee",
+      "appleMusic": "https://music.apple.com/us/album/first-light/1034879736?i=1034879950"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 13,
+      "title": "Thoughts of the Flying Dandelion",
+      "duration": "PT3M23S",
+      "isrc": "QM9AA1550115",
+      "spotify": "https://open.spotify.com/track/4C18itEJEGQIG9TiLaZWEJ",
+      "appleMusic": "https://music.apple.com/us/album/thoughts-of-the-flying-dandelion/1034879736?i=1034879954"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 14,
+      "title": "Sixteenhundred Eighty Five",
+      "duration": "PT1M54S",
+      "isrc": "QM9AA1550116",
+      "spotify": "https://open.spotify.com/track/0u69qfkQmihRmwtho16NWF",
+      "appleMusic": "https://music.apple.com/us/album/sixteenhundred-eighty-five/1034879736?i=1034879956"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 15,
+      "title": "Whispering Petals Stir",
+      "duration": "PT3M42S",
+      "isrc": "QM9AA1550117",
+      "spotify": "https://open.spotify.com/track/3OpBB5VgALdEvUt10RUorq",
+      "appleMusic": "https://music.apple.com/us/album/whispering-petals-stir/1034879736?i=1034879958"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 16,
+      "title": "Graceful Hummingbird",
+      "duration": "PT3M1S",
+      "isrc": "QM9AA1550118",
+      "spotify": "https://open.spotify.com/track/4JIoAr92bUIimnPVU9H6Hh",
+      "appleMusic": "https://music.apple.com/us/album/graceful-hummingbird/1034879736?i=1034879960"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 17,
+      "title": "Lake of Golden Wisdom",
+      "duration": "PT2M1S",
+      "isrc": "QM9AA1550119",
+      "spotify": "https://open.spotify.com/track/4IZiLx5LilU0l8Tsuqq1ao",
+      "appleMusic": "https://music.apple.com/us/album/lake-of-golden-wisdom/1034879736?i=1034879962"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 18,
+      "title": "Little Waterfall Tickled Pink",
+      "duration": "PT2M40S",
+      "isrc": "QM9AA1550120",
+      "spotify": "https://open.spotify.com/track/1T2AgNBhrJEsfSXpsyoQim",
+      "appleMusic": "https://music.apple.com/us/album/little-waterfall-tickled-pink/1034879736?i=1034879974"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 19,
+      "title": "Mellifluous Swan",
+      "duration": "PT2M46S",
+      "isrc": "QM9AA1550121",
+      "spotify": "https://open.spotify.com/track/4tA3l5qcmcJdlA97SUZ3HM",
+      "appleMusic": "https://music.apple.com/us/album/mellifluous-swan/1034879736?i=1034880039"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 20,
+      "title": "Scrumptious Morning Strawberry",
+      "duration": "PT2M3S",
+      "isrc": "QM9AA1550122",
+      "spotify": "https://open.spotify.com/track/20gvzHcYANXW8B3bjDT1Tw",
+      "appleMusic": "https://music.apple.com/us/album/scrumptious-morning-strawberry/1034879736?i=1034880056"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 21,
+      "title": "Hop of the Happy Lizard",
+      "duration": "PT1M54S",
+      "isrc": "QM9AA1550123",
+      "spotify": "https://open.spotify.com/track/0vS6fqjMJ9Drk7urq7Zj7Z",
+      "appleMusic": "https://music.apple.com/us/album/hop-of-the-happy-lizard/1034879736?i=1034880057"
+    },
+    {
+      "album": "Piano Reveries and Phantasies",
+      "position": 22,
+      "title": "Sensitive Butterfly Effect",
+      "duration": "PT4M30S",
+      "isrc": "QM9AA1550124",
+      "spotify": "https://open.spotify.com/track/0PaAZJQJWs4eDu1h6dVNGH",
+      "appleMusic": "https://music.apple.com/us/album/sensitive-butterfly-effect/1034879736?i=1034880058"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 1,
+      "title": "Blue",
+      "duration": "PT3M44S",
+      "isrc": "USX9P0729531",
+      "spotify": "https://open.spotify.com/track/7aCEOMBrXYtgFu4k7hzO8b",
+      "appleMusic": "https://music.apple.com/us/album/blue/264461603?i=264461605"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 2,
+      "title": "Scarlet",
+      "duration": "PT3M48S",
+      "isrc": "USX9P0729532",
+      "spotify": "https://open.spotify.com/track/3p85uAY5Dtg2wCgIwxNlZt",
+      "appleMusic": "https://music.apple.com/us/album/scarlet/264461603?i=264461711"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 3,
+      "title": "Purple",
+      "duration": "PT3M14S",
+      "isrc": "USX9P0729533",
+      "spotify": "https://open.spotify.com/track/5iqhQJ1m2RQpru1CD4rqFu",
+      "appleMusic": "https://music.apple.com/us/album/purple/264461603?i=264461723"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 4,
+      "title": "Mauve",
+      "duration": "PT3M34S",
+      "isrc": "USX9P0729534",
+      "spotify": "https://open.spotify.com/track/2a2MDY9Kyt6zeicJomlhdt",
+      "appleMusic": "https://music.apple.com/us/album/mauve/264461603?i=264461733"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 5,
+      "title": "Yellow",
+      "duration": "PT3M23S",
+      "isrc": "USX9P0729535",
+      "spotify": "https://open.spotify.com/track/2fbJangcxrd5E9MlYFCcXN",
+      "appleMusic": "https://music.apple.com/us/album/yellow/264461603?i=264461742"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 6,
+      "title": "Red",
+      "duration": "PT3M44S",
+      "isrc": "USX9P0729536",
+      "spotify": "https://open.spotify.com/track/0FunqwZTknHZMh1wI2yPOz",
+      "appleMusic": "https://music.apple.com/us/album/red/264461603?i=264461750"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 7,
+      "title": "Magenta",
+      "duration": "PT1M22S",
+      "isrc": "USX9P0729537",
+      "spotify": "https://open.spotify.com/track/73jkg7tj2WZJbTZCsTl2rQ",
+      "appleMusic": "https://music.apple.com/us/album/magenta/264461603?i=264461801"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 8,
+      "title": "Azure",
+      "duration": "PT4M30S",
+      "isrc": "USX9P0729538",
+      "spotify": "https://open.spotify.com/track/1Y9EfKw7N6qgDzf6ljTJAb",
+      "appleMusic": "https://music.apple.com/us/album/azure/264461603?i=264461811"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 9,
+      "title": "Pink",
+      "duration": "PT3M54S",
+      "isrc": "USX9P0729539",
+      "spotify": "https://open.spotify.com/track/2XPW8VJSasvqQ4edity1hV",
+      "appleMusic": "https://music.apple.com/us/album/pink/264461603?i=264461832"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 10,
+      "title": "Green",
+      "duration": "PT3M2S",
+      "isrc": "USX9P0729540",
+      "spotify": "https://open.spotify.com/track/1OSgTzAuoaYcWFFqmfnjez",
+      "appleMusic": "https://music.apple.com/us/album/green/264461603?i=264461881"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 11,
+      "title": "Orange",
+      "duration": "PT4M22S",
+      "isrc": "USX9P0729541",
+      "spotify": "https://open.spotify.com/track/44P2ZUG3SuweCo77E3k3oC",
+      "appleMusic": "https://music.apple.com/us/album/orange/264461603?i=264461890"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 12,
+      "title": "Sepia",
+      "duration": "PT3M50S",
+      "isrc": "USX9P0729542",
+      "spotify": "https://open.spotify.com/track/1KrFgVkqXnEXNbD8T6QF6D",
+      "appleMusic": "https://music.apple.com/us/album/sepia/264461603?i=264461932"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 13,
+      "title": "Aqua",
+      "duration": "PT4M33S",
+      "isrc": "USX9P0729543",
+      "spotify": "https://open.spotify.com/track/3sDrWdVzIfEIdmWyab7kYn",
+      "appleMusic": "https://music.apple.com/us/album/aqua/264461603?i=264461943"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 14,
+      "title": "Gray",
+      "duration": "PT4M10S",
+      "isrc": "USX9P0729544",
+      "spotify": "https://open.spotify.com/track/5KzHZaJv63ifW0jSZBBR9r",
+      "appleMusic": "https://music.apple.com/us/album/gray/264461603?i=264461965"
+    },
+    {
+      "album": "Piano In Colors",
+      "position": 15,
+      "title": "Cyan",
+      "duration": "PT2M31S",
+      "isrc": "USX9P0729545",
+      "spotify": "https://open.spotify.com/track/0UZClcIPrygU158OKmUEkJ",
+      "appleMusic": "https://music.apple.com/us/album/cyan/264461603?i=264461977"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 1,
+      "title": "Stormless Sea",
+      "duration": "PT2M42S",
+      "isrc": "USX9P1024608",
+      "spotify": "https://open.spotify.com/track/0Z9u15zBbZKLWpkMCL8Lwf",
+      "appleMusic": "https://music.apple.com/us/album/stormless-sea/409062605?i=409062606",
+      "songPage": "https://cleancalmpiano.com/stormless-sea/"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 2,
+      "title": "Ocean Road",
+      "duration": "PT3M3S",
+      "isrc": "USX9P1024609",
+      "spotify": "https://open.spotify.com/track/6URpDJ3EOgnQRvJK48TubR",
+      "appleMusic": "https://music.apple.com/us/album/ocean-road/409062605?i=409062607"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 3,
+      "title": "Window View",
+      "duration": "PT4M1S",
+      "isrc": "USX9P1024610",
+      "spotify": "https://open.spotify.com/track/6dBOA0yWPbiZI4G768rwU3",
+      "appleMusic": "https://music.apple.com/us/album/window-view/409062605?i=409062608",
+      "youtube": [
+        "https://www.youtube.com/watch?v=w-kyO-YpJkE"
+      ]
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 4,
+      "title": "Introspection",
+      "duration": "PT6M34S",
+      "isrc": "USX9P1024611",
+      "spotify": "https://open.spotify.com/track/401aahMXQ7LFgJV6T8vltZ",
+      "appleMusic": "https://music.apple.com/us/album/introspection/409062605?i=409062609"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 5,
+      "title": "Rainy Slumber",
+      "duration": "PT3M45S",
+      "isrc": "USX9P1024612",
+      "spotify": "https://open.spotify.com/track/5YkC9bq91GQosDOwT5x5km",
+      "appleMusic": "https://music.apple.com/us/album/rainy-slumber/409062605?i=409062610"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 6,
+      "title": "Lost Piano",
+      "duration": "PT3M11S",
+      "isrc": "USX9P1024613",
+      "spotify": "https://open.spotify.com/track/2qn2r7SUUPzK2np5dqSesF",
+      "appleMusic": "https://music.apple.com/us/album/lost-piano/409062605?i=409062611"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 7,
+      "title": "Calm Afterwards",
+      "duration": "PT5M49S",
+      "isrc": "USX9P1024614",
+      "spotify": "https://open.spotify.com/track/4f3FOB7zgnDrCDfvefJnDb",
+      "appleMusic": "https://music.apple.com/us/album/calm-afterwards/409062605?i=409062612"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 8,
+      "title": "Smiling Moment",
+      "duration": "PT1M49S",
+      "isrc": "USX9P1024615",
+      "spotify": "https://open.spotify.com/track/2J196RdK5j2tk5NA9S43Nc",
+      "appleMusic": "https://music.apple.com/us/album/smiling-moment/409062605?i=409062613"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 9,
+      "title": "A Little Dance",
+      "duration": "PT3M39S",
+      "isrc": "USX9P1024616",
+      "spotify": "https://open.spotify.com/track/2rAlZLbvru9c60X9HwPCUp",
+      "appleMusic": "https://music.apple.com/us/album/a-little-dance/409062605?i=409062614"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 10,
+      "title": "One Distant Piano",
+      "duration": "PT2M39S",
+      "isrc": "USX9P1024617",
+      "spotify": "https://open.spotify.com/track/4sBJH6WC1cyeXy1v0vL11F",
+      "appleMusic": "https://music.apple.com/us/album/one-distant-piano/409062605?i=409062615"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 11,
+      "title": "Five Minutes of Calm",
+      "duration": "PT5M17S",
+      "isrc": "USX9P1024618",
+      "spotify": "https://open.spotify.com/track/16WM5uNsWz4PqsDUWffR4t",
+      "appleMusic": "https://music.apple.com/us/album/five-minutes-of-calm/409062605?i=409062616",
+      "songPage": "https://cleancalmpiano.com/five-minutes-of-calm/",
+      "youtube": [
+        "https://www.youtube.com/watch?v=qQnAl4VfTsQ"
+      ]
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 12,
+      "title": "Innocence Regained",
+      "duration": "PT2M54S",
+      "isrc": "USX9P1024619",
+      "spotify": "https://open.spotify.com/track/51ORpo20jDXuqWbkLTXXr9",
+      "appleMusic": "https://music.apple.com/us/album/innocence-regained/409062605?i=409062617"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 13,
+      "title": "Misty Breeze",
+      "duration": "PT4M36S",
+      "isrc": "USX9P1024620",
+      "spotify": "https://open.spotify.com/track/2UsjzMvqoKx70XcX3LLS2H",
+      "appleMusic": "https://music.apple.com/us/album/misty-breeze/409062605?i=409062618",
+      "songPage": "https://cleancalmpiano.com/misty-breeze/"
+    },
+    {
+      "album": "Clean Calm Piano",
+      "position": 14,
+      "title": "The Trembling Question",
+      "duration": "PT3M38S",
+      "isrc": "USX9P1024621",
+      "spotify": "https://open.spotify.com/track/0ehf5jwBvaGZXJvLVmC0Ay",
+      "appleMusic": "https://music.apple.com/us/album/the-trembling-question/409062605?i=409062619",
+      "songPage": "https://cleancalmpiano.com/the-trembling-question/"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 1,
+      "title": "Halcyon",
+      "duration": "PT3M14S",
+      "isrc": "USX9P0651811",
+      "spotify": "https://open.spotify.com/track/63f3kwienzLlNG3Qzx2TIz",
+      "appleMusic": "https://music.apple.com/us/album/halcyon/211036753?i=211036757",
+      "scorePage": "https://lackadaisicalperfection.com/scores/halcyon-chords/"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 2,
+      "title": "Clarity",
+      "duration": "PT4M19S",
+      "isrc": "USX9P0651812",
+      "spotify": "https://open.spotify.com/track/5qSivxr5Dnbq4vyu7ChTTE",
+      "appleMusic": "https://music.apple.com/us/album/clarity/211036753?i=211036758"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 3,
+      "title": "Obsession",
+      "duration": "PT3M27S",
+      "isrc": "USX9P0651813",
+      "spotify": "https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI",
+      "appleMusic": "https://music.apple.com/us/album/obsession/211036753?i=211036760",
+      "scorePage": "https://lackadaisicalperfection.com/scores/obsession-chords-g-minor/"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 4,
+      "title": "Whisper",
+      "duration": "PT2M49S",
+      "isrc": "USX9P0651814",
+      "spotify": "https://open.spotify.com/track/1JmL6wIYKZpX4WmzweqwJn",
+      "appleMusic": "https://music.apple.com/us/album/whisper/211036753?i=211036762"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 5,
+      "title": "Spada",
+      "duration": "PT3M8S",
+      "isrc": "USX9P0651815",
+      "spotify": "https://open.spotify.com/track/3Lm0NYJaMsojvOFfxjW41g",
+      "appleMusic": "https://music.apple.com/us/album/spada/211036753?i=211036764"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 6,
+      "title": "Revelation",
+      "duration": "PT2M58S",
+      "isrc": "USX9P0651816",
+      "spotify": "https://open.spotify.com/track/66jTWAWUKFFiHhgtqKKbju",
+      "appleMusic": "https://music.apple.com/us/album/revelation/211036753?i=211036765"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 7,
+      "title": "Sojourn",
+      "duration": "PT2M29S",
+      "isrc": "USX9P0651817",
+      "spotify": "https://open.spotify.com/track/5xVZ4BxlpjmBPRVpBi1b4q",
+      "appleMusic": "https://music.apple.com/us/album/sojourn/211036753?i=211036767"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 8,
+      "title": "Constellation",
+      "duration": "PT4M58S",
+      "isrc": "USX9P0651818",
+      "spotify": "https://open.spotify.com/track/4rSX7WfGghj27ysV64hvUE",
+      "appleMusic": "https://music.apple.com/us/album/constellation/211036753?i=211036769"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 9,
+      "title": "Domani",
+      "duration": "PT2M37S",
+      "isrc": "USX9P0651819",
+      "spotify": "https://open.spotify.com/track/4ItoPITDwkoAxawWz0mstb",
+      "appleMusic": "https://music.apple.com/us/album/domani/211036753?i=211036771"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 10,
+      "title": "Dream",
+      "duration": "PT1M55S",
+      "isrc": "USX9P0651820",
+      "spotify": "https://open.spotify.com/track/4yIu6k2VEJ8h16UKHLUGh3",
+      "appleMusic": "https://music.apple.com/us/album/dream/211036753?i=211036772"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 11,
+      "title": "Apogee",
+      "duration": "PT4M22S",
+      "isrc": "USX9P0651821",
+      "spotify": "https://open.spotify.com/track/0GYn3vDctnvVEpVQJKIifG",
+      "appleMusic": "https://music.apple.com/us/album/apogee/211036753?i=211036775"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 12,
+      "title": "Atmosphere",
+      "duration": "PT3M14S",
+      "isrc": "USX9P0651822",
+      "spotify": "https://open.spotify.com/track/266x0m3Y83Yr1kI3BkGXeQ",
+      "appleMusic": "https://music.apple.com/us/album/atmosphere/211036753?i=211036809"
+    },
+    {
+      "album": "Melodic Subtlety",
+      "position": 13,
+      "title": "Reine",
+      "duration": "PT7M30S",
+      "isrc": "USX9P0651823",
+      "spotify": "https://open.spotify.com/track/24iBKU4P1DFzEeMYkQBk8q",
+      "appleMusic": "https://music.apple.com/us/album/reine/211036753?i=211036811"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 1,
+      "title": "Transient Preservation",
+      "duration": "PT3M46S",
+      "isrc": "USCGJ0961571",
+      "spotify": "https://open.spotify.com/track/1NkgwdWbSqWD8kMxBttZxj",
+      "appleMusic": "https://music.apple.com/us/album/transient-preservation/312989854?i=312989857"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 2,
+      "title": "Rapturous Pursuit",
+      "duration": "PT4M0S",
+      "isrc": "USCGJ0961572",
+      "spotify": "https://open.spotify.com/track/2cvCDAlFbsuZjPTIBMhQGX",
+      "appleMusic": "https://music.apple.com/us/album/rapturous-pursuit/312989854?i=312989858"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 3,
+      "title": "Whimsical Introspection",
+      "duration": "PT3M56S",
+      "isrc": "USCGJ0961573",
+      "spotify": "https://open.spotify.com/track/4ethTOvzlKiuzpP1OL7WD6",
+      "appleMusic": "https://music.apple.com/us/album/whimsical-introspection/312989854?i=312989859"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 4,
+      "title": "Gregarious Sanctuary",
+      "duration": "PT3M8S",
+      "isrc": "USCGJ0961574",
+      "spotify": "https://open.spotify.com/track/2Gagivsd2rz27x66V5bQOT",
+      "appleMusic": "https://music.apple.com/us/album/gregarious-sanctuary/312989854?i=312989860"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 5,
+      "title": "Beloved Insistence",
+      "duration": "PT4M0S",
+      "isrc": "USCGJ0961575",
+      "spotify": "https://open.spotify.com/track/3uWxcsBeQDY8sp2iQCwr1D",
+      "appleMusic": "https://music.apple.com/us/album/beloved-insistence/312989854?i=312989861"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 6,
+      "title": "Precocious Spontaneity",
+      "duration": "PT3M56S",
+      "isrc": "USCGJ0961576",
+      "spotify": "https://open.spotify.com/track/45v5V13LQltS7LsZSu8KqH",
+      "appleMusic": "https://music.apple.com/us/album/precocious-spontaneity/312989854?i=312989862"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 7,
+      "title": "Phantom Sensibility",
+      "duration": "PT3M41S",
+      "isrc": "USCGJ0961577",
+      "spotify": "https://open.spotify.com/track/5fNQ6dtGIPxoqf52u4vgfm",
+      "appleMusic": "https://music.apple.com/us/album/phantom-sensibility/312989854?i=312989863"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 8,
+      "title": "Magnanimous Sigh",
+      "duration": "PT3M9S",
+      "isrc": "USCGJ0961578",
+      "spotify": "https://open.spotify.com/track/02iDWGrcIjZb1lOVBowecX",
+      "appleMusic": "https://music.apple.com/us/album/magnanimous-sigh/312989854?i=312989865"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 9,
+      "title": "Lavish Persistence",
+      "duration": "PT3M14S",
+      "isrc": "USCGJ0961579",
+      "spotify": "https://open.spotify.com/track/4ZJlsgil6aibdCNWpFub6O",
+      "appleMusic": "https://music.apple.com/us/album/lavish-persistence/312989854?i=312989866"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 10,
+      "title": "Inevitable Despondency",
+      "duration": "PT7M9S",
+      "isrc": "USCGJ0961580",
+      "spotify": "https://open.spotify.com/track/5z2PlCimsW5Vkfpz6Y8BEC",
+      "appleMusic": "https://music.apple.com/us/album/inevitable-despondency/312989854?i=312989867"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 11,
+      "title": "Finessed Spectacle",
+      "duration": "PT2M32S",
+      "isrc": "USCGJ0961581",
+      "spotify": "https://open.spotify.com/track/0ZzQjZgfZDGULaoGG9QtvJ",
+      "appleMusic": "https://music.apple.com/us/album/finessed-spectacle/312989854?i=312989868"
+    },
+    {
+      "album": "Tantalizing Proof",
+      "position": 12,
+      "title": "Curious Aloofness",
+      "duration": "PT4M15S",
+      "isrc": "USCGJ0961582",
+      "spotify": "https://open.spotify.com/track/6rAUsBu6mGvStQ7530NVFd",
+      "appleMusic": "https://music.apple.com/us/album/curious-aloofness/312989854?i=312989869"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 1,
+      "title": "Flowing Spontaneity",
+      "duration": "PT4M14S",
+      "isrc": "USCGJ1404991",
+      "spotify": "https://open.spotify.com/track/21dwQ5HLPtXQblxA1DOnND",
+      "appleMusic": "https://music.apple.com/us/album/flowing-spontaneity/839652860?i=839653890",
+      "youtube": [
+        "https://www.youtube.com/watch?v=dB0G6EzVPGM"
+      ]
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 2,
+      "title": "Flying Freedom",
+      "duration": "PT3M41S",
+      "isrc": "USCGJ1404992",
+      "spotify": "https://open.spotify.com/track/7hNzgMVUcRGBy4LD9fwl3A",
+      "appleMusic": "https://music.apple.com/us/album/flying-freedom/839652860?i=839653892"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 3,
+      "title": "Beguiling Dance",
+      "duration": "PT3M25S",
+      "isrc": "USCGJ1404993",
+      "spotify": "https://open.spotify.com/track/5uOLXaDUv6UPCaHBKcd1of",
+      "appleMusic": "https://music.apple.com/us/album/beguiling-dance/839652860?i=839653893",
+      "youtube": [
+        "https://www.youtube.com/watch?v=Z0lOZ6r27so"
+      ]
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 4,
+      "title": "Tranquil Wisdom",
+      "duration": "PT2M44S",
+      "isrc": "USCGJ1404994",
+      "spotify": "https://open.spotify.com/track/0BMOQDSAEDMewVmkFcCuSI",
+      "appleMusic": "https://music.apple.com/us/album/tranquil-wisdom/839652860?i=839653894"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 5,
+      "title": "Pure Intentions",
+      "duration": "PT2M35S",
+      "isrc": "USCGJ1404995",
+      "spotify": "https://open.spotify.com/track/5v2Z4cwkGfzw1OAO3TG9Cd",
+      "appleMusic": "https://music.apple.com/us/album/pure-intentions/839652860?i=839653895",
+      "youtube": [
+        "https://www.youtube.com/watch?v=x8jUt0TPRI0"
+      ]
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 6,
+      "title": "Searching Truth",
+      "duration": "PT2M42S",
+      "isrc": "USCGJ1404996",
+      "spotify": "https://open.spotify.com/track/7BXJ8VZhysMLakmw6BhWw8",
+      "appleMusic": "https://music.apple.com/us/album/searching-truth/839652860?i=839653896"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 7,
+      "title": "Cautious Belief",
+      "duration": "PT3M22S",
+      "isrc": "USCGJ1404997",
+      "spotify": "https://open.spotify.com/track/5QL2rXKU42thpjOxISWAnI",
+      "appleMusic": "https://music.apple.com/us/album/cautious-belief/839652860?i=839653897"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 8,
+      "title": "Unforgettable Disquiet",
+      "duration": "PT2M50S",
+      "isrc": "USCGJ1404998",
+      "spotify": "https://open.spotify.com/track/77YeMV3nL4Blc3TnaubWYA",
+      "appleMusic": "https://music.apple.com/us/album/unforgettable-disquiet/839652860?i=839653898",
+      "youtube": [
+        "https://www.youtube.com/watch?v=KW3G8lU7xC4"
+      ]
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 9,
+      "title": "Playful Trek",
+      "duration": "PT3M58S",
+      "isrc": "USCGJ1404999",
+      "spotify": "https://open.spotify.com/track/10MWIl93o2kNxqdJ2eUHmS",
+      "appleMusic": "https://music.apple.com/us/album/playful-trek/839652860?i=839653902"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 10,
+      "title": "Happy Reawakening",
+      "duration": "PT3M10S",
+      "isrc": "USCGJ1405000",
+      "spotify": "https://open.spotify.com/track/7IB9A8atrwObkOTss15ncA",
+      "appleMusic": "https://music.apple.com/us/album/happy-reawakening/839652860?i=839653903"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 11,
+      "title": "Loquacious Daydream",
+      "duration": "PT9M47S",
+      "isrc": "USCGJ1405001",
+      "spotify": "https://open.spotify.com/track/1qCEXIkpkCxh7wB3SnY9BR",
+      "appleMusic": "https://music.apple.com/us/album/loquacious-daydream/839652860?i=839653910"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 12,
+      "title": "Loony Joyfulness",
+      "duration": "PT2M2S",
+      "isrc": "USCGJ1405002",
+      "spotify": "https://open.spotify.com/track/7oakyG8Nk1g2DSMUSegfGM",
+      "appleMusic": "https://music.apple.com/us/album/loony-joyfulness/839652860?i=839653911",
+      "youtube": [
+        "https://www.youtube.com/watch?v=nRtvReUuv8M"
+      ]
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 13,
+      "title": "Indelible Memory",
+      "duration": "PT2M24S",
+      "isrc": "USCGJ1405003",
+      "spotify": "https://open.spotify.com/track/7a1USV9PEmeveJjd3LD6w8",
+      "appleMusic": "https://music.apple.com/us/album/indelible-memory/839652860?i=839653912"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 14,
+      "title": "Fantastical Present",
+      "duration": "PT4M47S",
+      "isrc": "USCGJ1405004",
+      "spotify": "https://open.spotify.com/track/4IlGXT1tmw3jZDYkMRqhbQ",
+      "appleMusic": "https://music.apple.com/us/album/fantastical-present/839652860?i=839653913"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 15,
+      "title": "Dark Divinity",
+      "duration": "PT6M25S",
+      "isrc": "USCGJ1405005",
+      "spotify": "https://open.spotify.com/track/1xW6mmmQeT68cc5juPny9c",
+      "appleMusic": "https://music.apple.com/us/album/dark-divinity/839652860?i=839653914"
+    },
+    {
+      "album": "Smitten with the Muses",
+      "position": 16,
+      "title": "Pure Freedom",
+      "duration": "PT3M16S",
+      "isrc": "USCGJ1405006",
+      "spotify": "https://open.spotify.com/track/6xFkKEbuRKmoZU2DZ92cPi",
+      "appleMusic": "https://music.apple.com/us/album/pure-freedom/839652860?i=839653915"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 1,
+      "title": "Bangkok",
+      "duration": "PT2M57S",
+      "isrc": "USCGH1280318",
+      "spotify": "https://open.spotify.com/track/48fseZj6qGRjahTiCwxy1Z",
+      "appleMusic": "https://music.apple.com/us/album/bangkok/505482468?i=505482770"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 2,
+      "title": "Bhutan",
+      "duration": "PT3M26S",
+      "isrc": "USCGH1280319",
+      "spotify": "https://open.spotify.com/track/4taAFhOTlDMFUzJvQlH77w",
+      "appleMusic": "https://music.apple.com/us/album/bhutan/505482468?i=505482771"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 3,
+      "title": "Barbados",
+      "duration": "PT3M1S",
+      "isrc": "USCGH1280320",
+      "spotify": "https://open.spotify.com/track/4JxAhDmvF6oNNG8Omc8q2m",
+      "appleMusic": "https://music.apple.com/us/album/barbados/505482468?i=505482772"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 4,
+      "title": "Vermont",
+      "duration": "PT3M37S",
+      "isrc": "USCGH1280321",
+      "spotify": "https://open.spotify.com/track/5BKH9ZYaxgvXpcglxSLM4A",
+      "appleMusic": "https://music.apple.com/us/album/vermont/505482468?i=505482773"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 5,
+      "title": "Tokyo",
+      "duration": "PT3M2S",
+      "isrc": "USCGH1280322",
+      "spotify": "https://open.spotify.com/track/0XNJtUOBOcTviYDpKLGHt0",
+      "appleMusic": "https://music.apple.com/us/album/tokyo/505482468?i=505482774"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 6,
+      "title": "Teterboro",
+      "duration": "PT2M44S",
+      "isrc": "USCGH1280323",
+      "spotify": "https://open.spotify.com/track/1LagZYBRRPXwTjdQ2u77XF",
+      "appleMusic": "https://music.apple.com/us/album/teterboro/505482468?i=505482775"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 7,
+      "title": "Tanalot",
+      "duration": "PT3M48S",
+      "isrc": "USCGH1280324",
+      "spotify": "https://open.spotify.com/track/6dfcVDotCCTYTtjiUxxkGK",
+      "appleMusic": "https://music.apple.com/us/album/tanalot/505482468?i=505482777"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 8,
+      "title": "Dublin",
+      "duration": "PT5M22S",
+      "isrc": "USCGH1280325",
+      "spotify": "https://open.spotify.com/track/4NwD7hLdbLS1ZU3RXG3DwP",
+      "appleMusic": "https://music.apple.com/us/album/dublin/505482468?i=505482778"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 9,
+      "title": "Luang Prabang",
+      "duration": "PT3M50S",
+      "isrc": "USCGH1280326",
+      "spotify": "https://open.spotify.com/track/3KmPWO2DDWAoFMxC0VYPfs",
+      "appleMusic": "https://music.apple.com/us/album/luang-prabang/505482468?i=505482779"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 10,
+      "title": "New Delhi",
+      "duration": "PT1M35S",
+      "isrc": "USCGH1280327",
+      "spotify": "https://open.spotify.com/track/75ZGqqXOwVTFgIVbG8QvL7",
+      "appleMusic": "https://music.apple.com/us/album/new-delhi/505482468?i=505482780"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 11,
+      "title": "Miami Beach",
+      "duration": "PT2M52S",
+      "isrc": "USCGH1280328",
+      "spotify": "https://open.spotify.com/track/4TBaRHBFCODTrYe2qP3rEc",
+      "appleMusic": "https://music.apple.com/us/album/miami-beach/505482468?i=505482781"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 12,
+      "title": "Maldives",
+      "duration": "PT3M56S",
+      "isrc": "USCGH1280329",
+      "spotify": "https://open.spotify.com/track/3v8h4L3iqqGSwBypPxiFui",
+      "appleMusic": "https://music.apple.com/us/album/maldives/505482468?i=505482782"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 13,
+      "title": "Not Here",
+      "duration": "PT3M22S",
+      "isrc": "USCGH1280330",
+      "spotify": "https://open.spotify.com/track/6QsnBYyOysVFWJa9Ew8J7Y",
+      "appleMusic": "https://music.apple.com/us/album/not-here/505482468?i=505482783"
+    },
+    {
+      "album": "Where In The World Is Diane",
+      "position": 14,
+      "title": "Shanghai",
+      "duration": "PT3M40S",
+      "isrc": "USCGH1280331",
+      "spotify": "https://open.spotify.com/track/4Ceer5u8azzxJHgloAfhl5",
+      "appleMusic": "https://music.apple.com/us/album/shanghai/505482468?i=505482785"
+    }
+  ],
+  "scores": [
+    {
+      "title": "Tapestry of Whispers, with chords",
+      "page": "https://lackadaisicalperfection.com/scores/tapestry-of-whispers-chords/",
+      "pdf": "https://lackadaisicalperfection.com/assets/tapestry-of-whispers-chords.pdf",
+      "spotify": "https://open.spotify.com/track/5EEBYde0Cn459esR9Kohjn",
+      "appleMusic": "https://music.apple.com/us/album/tapestry-of-whispers/6820663406?i=6820663407"
+    },
+    {
+      "title": "Luminescent Dreams, with chords",
+      "page": "https://lackadaisicalperfection.com/scores/luminescent-dreams-chords/",
+      "pdf": "https://lackadaisicalperfection.com/assets/luminescent-dreams-chords.pdf",
+      "spotify": "https://open.spotify.com/track/6Ye477sEzcJg1T6HR0LpRO",
+      "appleMusic": "https://music.apple.com/us/album/luminescent-dreams/6818323895?i=6818323896"
+    },
+    {
+      "title": "Lackadaisical Perfection, Piano Score with Chords",
+      "page": "https://lackadaisicalperfection.com/scores/lackadaisical-perfection-chords/",
+      "pdf": "https://lackadaisicalperfection.com/assets/lackadaisical-perfection-chords.pdf",
+      "spotify": "https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky",
+      "appleMusic": "https://music.apple.com/us/album/lackadaisical-perfection/6820767050?i=6820767051"
+    },
+    {
+      "title": "Obsession, with chords, G minor",
+      "page": "https://lackadaisicalperfection.com/scores/obsession-chords-g-minor/",
+      "pdf": "https://lackadaisicalperfection.com/assets/obsession-chords-g-minor.pdf",
+      "spotify": "https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI",
+      "appleMusic": "https://music.apple.com/us/album/obsession/211036753?i=211036760"
+    },
+    {
+      "title": "Obsession, with chords, transposed to A minor",
+      "page": "https://lackadaisicalperfection.com/scores/obsession-chords-a-minor/",
+      "pdf": "https://lackadaisicalperfection.com/assets/obsession-chords-a-minor.pdf",
+      "spotify": "https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI",
+      "appleMusic": "https://music.apple.com/us/album/obsession/211036753?i=211036760"
+    },
+    {
+      "title": "Halcyon, with chords",
+      "page": "https://lackadaisicalperfection.com/scores/halcyon-chords/",
+      "pdf": "https://lackadaisicalperfection.com/assets/halcyon-chords.pdf",
+      "spotify": "https://open.spotify.com/track/63f3kwienzLlNG3Qzx2TIz",
+      "appleMusic": "https://music.apple.com/us/album/halcyon/211036753?i=211036757"
+    },
+    {
+      "title": "Song of the Grasshopper, with chords",
+      "page": "https://lackadaisicalperfection.com/scores/song-of-the-grasshopper-chords/",
+      "pdf": "https://lackadaisicalperfection.com/assets/song-of-the-grasshopper-chords.pdf",
+      "spotify": "https://open.spotify.com/track/5ZTrnzqa8ObsnNG4ccNvoV",
+      "appleMusic": "https://music.apple.com/us/album/song-of-the-grasshopper/1034879736?i=1034879741"
+    }
+  ]
+}

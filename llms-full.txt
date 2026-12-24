@@ -1,0 +1,288 @@
+# David Rivera catalog
+
+> Full catalog of eight albums by American composer David Rivera. Machine-readable copy: https://lackadaisicalperfection.com/catalog.json
+
+## Composer
+
+- Name: David Rivera
+- ID: https://lackadaisicalperfection.com/about/#david-rivera
+- About: https://lackadaisicalperfection.com/about/
+
+### Same as
+
+- https://open.spotify.com/artist/5qoC4NXvjfV3cylbXALzV3
+- https://music.apple.com/us/artist/david-rivera/1325691064
+- https://music.amazon.com/artists/B0HJF4T4QZ
+- https://x.com/melodicsubtlety
+- https://www.facebook.com/pianoincolors
+- https://www.instagram.com/pianodavid1492/
+- https://www.pandora.com/artist/david-rivera/ARXtg47gfjlv3nJ
+- https://www.youtube.com/@melodicsubtlety
+- https://lackadaisicalperfection.com/
+- https://pianoreveries.com/
+- https://pianoincolors.com/
+- https://cleancalmpiano.com/
+- https://melodicsubtlety.com/
+- https://tantalizingproof.com/
+- https://smittenwiththemuses.com/
+- https://whereintheworldisdiane.com/
+
+## Albums
+
+### Lackadaisical Perfection
+
+- Site: https://lackadaisicalperfection.com/
+- Listening moment: Piano for late-night writing
+- Date: 2027-01-08
+- Note: The full album is out 8 January 2027. Three singles are out now. The other eight pieces do not have store links yet.
+
+Tracks:
+
+1. Anxious Tranquility (2:38, ISRC USX9P2670844). Store links arrive with the album on 8 January 2027.
+2. Tapestry of Whispers (2:28, ISRC USX9P2653328). Spotify: https://open.spotify.com/track/5EEBYde0Cn459esR9Kohjn. Apple Music: https://music.apple.com/us/album/tapestry-of-whispers/6820663406?i=6820663407. Amazon Music: https://music.amazon.com/albums/B0HMFN2M3T. Song page: https://lackadaisicalperfection.com/tapestry-of-whispers/. Score: https://lackadaisicalperfection.com/scores/tapestry-of-whispers-chords/. YouTube: https://youtu.be/qoK6yj5SjIA, https://youtu.be/M4foGOqVdyU
+3. Epic Voyage (3:28, ISRC USX9P2670845). Store links arrive with the album on 8 January 2027.
+4. Malbec Silence (7:13, ISRC USX9P2670846). Store links arrive with the album on 8 January 2027.
+5. Mellowitude in Three (2:14, ISRC USX9P2670847). Store links arrive with the album on 8 January 2027.
+6. Fugacious Eternity (5:12, ISRC USX9P2670848). Store links arrive with the album on 8 January 2027.
+7. Drops of Hesitation (3:44, ISRC USX9P2670849). Store links arrive with the album on 8 January 2027.
+8. Absurd Expectation (1:59, ISRC USX9P2670850). Store links arrive with the album on 8 January 2027.
+9. Lackadaisical Perfection (2:44, ISRC USX9P2662265). Spotify: https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky. Apple Music: https://music.apple.com/us/album/lackadaisical-perfection/6820767050?i=6820767051. Amazon Music: https://music.amazon.com/albums/B0HMFT7TCJ. Score: https://lackadaisicalperfection.com/scores/lackadaisical-perfection-chords/. YouTube: https://youtu.be/krvgd41u-Zw
+10. Fortuitous Discovery (3:39, ISRC USX9P2670851). Store links arrive with the album on 8 January 2027.
+11. Luminescent Dreams (4:38, ISRC USX9P2637038). Spotify: https://open.spotify.com/track/6Ye477sEzcJg1T6HR0LpRO. Apple Music: https://music.apple.com/us/album/luminescent-dreams/6818323895?i=6818323896. Amazon Music: https://music.amazon.com/albums/B0HLRPB1WJ. Score: https://lackadaisicalperfection.com/scores/luminescent-dreams-chords/. YouTube: https://youtu.be/r50E7jmCO2k
+
+### Piano Reveries and Phantasies
+
+- Site: https://pianoreveries.com/
+- Listening moment: For an evening with a book
+- Date: 2015
+- Spotify: https://open.spotify.com/album/3Yo4sk9QOR7ToSO01Wn72U
+- Apple Music: https://music.apple.com/us/album/piano-reveries-and-phantasies/1034879736
+- Amazon Music: https://music.amazon.com/albums/B014LUOTLU
+
+Tracks:
+
+1. Leaf On a Journey Through Time (3:57, ISRC QM9AA1550103). Spotify: https://open.spotify.com/track/6OMVtD6QmuCJpG10ylOoUi. Apple Music: https://music.apple.com/us/album/leaf-on-a-journey-through-time/1034879736?i=1034879739
+2. A Pondering Spider Weaves (5:13, ISRC QM9AA1550104). Spotify: https://open.spotify.com/track/5fM7Sv3dSvuaFS2ceFtzRL. Apple Music: https://music.apple.com/us/album/a-pondering-spider-weaves/1034879736?i=1034879740
+3. Song of the Grasshopper (3:11, ISRC QM9AA1550105). Spotify: https://open.spotify.com/track/5ZTrnzqa8ObsnNG4ccNvoV. Apple Music: https://music.apple.com/us/album/song-of-the-grasshopper/1034879736?i=1034879741. Score: https://lackadaisicalperfection.com/scores/song-of-the-grasshopper-chords/
+4. Beetle in Slow Motion (3:00, ISRC QM9AA1550106). Spotify: https://open.spotify.com/track/6SV1XyyoMLYfqXyZbOPJfC. Apple Music: https://music.apple.com/us/album/beetle-in-slow-motion/1034879736?i=1034879742
+5. Meditating Mantis (3:46, ISRC QM9AA1550107). Spotify: https://open.spotify.com/track/0kAD47GBeP76xOrxzqYinZ. Apple Music: https://music.apple.com/us/album/meditating-mantis/1034879736?i=1034879743
+6. Flowers Sneezing (2:37, ISRC QM9AA1550108). Spotify: https://open.spotify.com/track/5JvBc0dExPjpigt9BqJT4Y. Apple Music: https://music.apple.com/us/album/flowers-sneezing/1034879736?i=1034879744
+7. Dance of the Ant (3:47, ISRC QM9AA1550109). Spotify: https://open.spotify.com/track/0WnLfUFgZYG4vzeKVlmZZu. Apple Music: https://music.apple.com/us/album/dance-of-the-ant/1034879736?i=1034879745
+8. Twisting Trail (3:16, ISRC QM9AA1550110). Spotify: https://open.spotify.com/track/4osw45aXP4wE8rl8R2nGG0. Apple Music: https://music.apple.com/us/album/twisting-trail/1034879736?i=1034879746
+9. Delicious Sunset (3:04, ISRC QM9AA1550111). Spotify: https://open.spotify.com/track/5kM3ORryrvJ7d2BitAWxoa. Apple Music: https://music.apple.com/us/album/delicious-sunset/1034879736?i=1034879751
+10. Om Provisation (7:58, ISRC QM9AA1550112). Spotify: https://open.spotify.com/track/025xinS2zIytaqG1en6tbM. Apple Music: https://music.apple.com/us/album/om-provisation/1034879736?i=1034879760
+11. Enchanted Forest (3:28, ISRC QM9AA1550113). Spotify: https://open.spotify.com/track/71v2jDWZNOKzUa4jhml2DS. Apple Music: https://music.apple.com/us/album/enchanted-forest/1034879736?i=1034879763
+12. First Light (4:22, ISRC QM9AA1550114). Spotify: https://open.spotify.com/track/1iVgcD1YBevq6Kkfb2Jgee. Apple Music: https://music.apple.com/us/album/first-light/1034879736?i=1034879950
+13. Thoughts of the Flying Dandelion (3:23, ISRC QM9AA1550115). Spotify: https://open.spotify.com/track/4C18itEJEGQIG9TiLaZWEJ. Apple Music: https://music.apple.com/us/album/thoughts-of-the-flying-dandelion/1034879736?i=1034879954
+14. Sixteenhundred Eighty Five (1:54, ISRC QM9AA1550116). Spotify: https://open.spotify.com/track/0u69qfkQmihRmwtho16NWF. Apple Music: https://music.apple.com/us/album/sixteenhundred-eighty-five/1034879736?i=1034879956
+15. Whispering Petals Stir (3:42, ISRC QM9AA1550117). Spotify: https://open.spotify.com/track/3OpBB5VgALdEvUt10RUorq. Apple Music: https://music.apple.com/us/album/whispering-petals-stir/1034879736?i=1034879958
+16. Graceful Hummingbird (3:01, ISRC QM9AA1550118). Spotify: https://open.spotify.com/track/4JIoAr92bUIimnPVU9H6Hh. Apple Music: https://music.apple.com/us/album/graceful-hummingbird/1034879736?i=1034879960
+17. Lake of Golden Wisdom (2:01, ISRC QM9AA1550119). Spotify: https://open.spotify.com/track/4IZiLx5LilU0l8Tsuqq1ao. Apple Music: https://music.apple.com/us/album/lake-of-golden-wisdom/1034879736?i=1034879962
+18. Little Waterfall Tickled Pink (2:40, ISRC QM9AA1550120). Spotify: https://open.spotify.com/track/1T2AgNBhrJEsfSXpsyoQim. Apple Music: https://music.apple.com/us/album/little-waterfall-tickled-pink/1034879736?i=1034879974
+19. Mellifluous Swan (2:46, ISRC QM9AA1550121). Spotify: https://open.spotify.com/track/4tA3l5qcmcJdlA97SUZ3HM. Apple Music: https://music.apple.com/us/album/mellifluous-swan/1034879736?i=1034880039
+20. Scrumptious Morning Strawberry (2:03, ISRC QM9AA1550122). Spotify: https://open.spotify.com/track/20gvzHcYANXW8B3bjDT1Tw. Apple Music: https://music.apple.com/us/album/scrumptious-morning-strawberry/1034879736?i=1034880056
+21. Hop of the Happy Lizard (1:54, ISRC QM9AA1550123). Spotify: https://open.spotify.com/track/0vS6fqjMJ9Drk7urq7Zj7Z. Apple Music: https://music.apple.com/us/album/hop-of-the-happy-lizard/1034879736?i=1034880057
+22. Sensitive Butterfly Effect (4:30, ISRC QM9AA1550124). Spotify: https://open.spotify.com/track/0PaAZJQJWs4eDu1h6dVNGH. Apple Music: https://music.apple.com/us/album/sensitive-butterfly-effect/1034879736?i=1034880058
+
+### Piano In Colors
+
+- Site: https://pianoincolors.com/
+- Listening moment: For a rainy afternoon or a slow Sunday
+- Date: 2007
+- Spotify: https://open.spotify.com/album/28GABnzs8i3YUtlWuWz3g3
+- Apple Music: https://music.apple.com/us/album/piano-in-colors-beautiful-melodies/264461603
+- Amazon Music: https://music.amazon.com/albums/B001A3CHW0
+
+Tracks:
+
+1. Blue (3:44, ISRC USX9P0729531). Spotify: https://open.spotify.com/track/7aCEOMBrXYtgFu4k7hzO8b. Apple Music: https://music.apple.com/us/album/blue/264461603?i=264461605
+2. Scarlet (3:48, ISRC USX9P0729532). Spotify: https://open.spotify.com/track/3p85uAY5Dtg2wCgIwxNlZt. Apple Music: https://music.apple.com/us/album/scarlet/264461603?i=264461711
+3. Purple (3:14, ISRC USX9P0729533). Spotify: https://open.spotify.com/track/5iqhQJ1m2RQpru1CD4rqFu. Apple Music: https://music.apple.com/us/album/purple/264461603?i=264461723
+4. Mauve (3:34, ISRC USX9P0729534). Spotify: https://open.spotify.com/track/2a2MDY9Kyt6zeicJomlhdt. Apple Music: https://music.apple.com/us/album/mauve/264461603?i=264461733
+5. Yellow (3:23, ISRC USX9P0729535). Spotify: https://open.spotify.com/track/2fbJangcxrd5E9MlYFCcXN. Apple Music: https://music.apple.com/us/album/yellow/264461603?i=264461742
+6. Red (3:44, ISRC USX9P0729536). Spotify: https://open.spotify.com/track/0FunqwZTknHZMh1wI2yPOz. Apple Music: https://music.apple.com/us/album/red/264461603?i=264461750
+7. Magenta (1:22, ISRC USX9P0729537). Spotify: https://open.spotify.com/track/73jkg7tj2WZJbTZCsTl2rQ. Apple Music: https://music.apple.com/us/album/magenta/264461603?i=264461801
+8. Azure (4:30, ISRC USX9P0729538). Spotify: https://open.spotify.com/track/1Y9EfKw7N6qgDzf6ljTJAb. Apple Music: https://music.apple.com/us/album/azure/264461603?i=264461811
+9. Pink (3:54, ISRC USX9P0729539). Spotify: https://open.spotify.com/track/2XPW8VJSasvqQ4edity1hV. Apple Music: https://music.apple.com/us/album/pink/264461603?i=264461832
+10. Green (3:02, ISRC USX9P0729540). Spotify: https://open.spotify.com/track/1OSgTzAuoaYcWFFqmfnjez. Apple Music: https://music.apple.com/us/album/green/264461603?i=264461881
+11. Orange (4:22, ISRC USX9P0729541). Spotify: https://open.spotify.com/track/44P2ZUG3SuweCo77E3k3oC. Apple Music: https://music.apple.com/us/album/orange/264461603?i=264461890
+12. Sepia (3:50, ISRC USX9P0729542). Spotify: https://open.spotify.com/track/1KrFgVkqXnEXNbD8T6QF6D. Apple Music: https://music.apple.com/us/album/sepia/264461603?i=264461932
+13. Aqua (4:33, ISRC USX9P0729543). Spotify: https://open.spotify.com/track/3sDrWdVzIfEIdmWyab7kYn. Apple Music: https://music.apple.com/us/album/aqua/264461603?i=264461943
+14. Gray (4:10, ISRC USX9P0729544). Spotify: https://open.spotify.com/track/5KzHZaJv63ifW0jSZBBR9r. Apple Music: https://music.apple.com/us/album/gray/264461603?i=264461965
+15. Cyan (2:31, ISRC USX9P0729545). Spotify: https://open.spotify.com/track/0UZClcIPrygU158OKmUEkJ. Apple Music: https://music.apple.com/us/album/cyan/264461603?i=264461977
+
+### Clean Calm Piano
+
+- Site: https://cleancalmpiano.com/
+- Listening moment: For a quiet morning of desk work
+- Date: 2010
+- Spotify: https://open.spotify.com/album/0KD95YpNKPaDFf7gcsVfus
+- Apple Music: https://music.apple.com/us/album/clean-calm-piano/409062605
+- Amazon Music: https://music.amazon.com/albums/B004FZR9SC
+
+Tracks:
+
+1. Stormless Sea (2:42, ISRC USX9P1024608). Spotify: https://open.spotify.com/track/0Z9u15zBbZKLWpkMCL8Lwf. Apple Music: https://music.apple.com/us/album/stormless-sea/409062605?i=409062606. Song page: https://cleancalmpiano.com/stormless-sea/
+2. Ocean Road (3:03, ISRC USX9P1024609). Spotify: https://open.spotify.com/track/6URpDJ3EOgnQRvJK48TubR. Apple Music: https://music.apple.com/us/album/ocean-road/409062605?i=409062607
+3. Window View (4:01, ISRC USX9P1024610). Spotify: https://open.spotify.com/track/6dBOA0yWPbiZI4G768rwU3. Apple Music: https://music.apple.com/us/album/window-view/409062605?i=409062608. YouTube: https://www.youtube.com/watch?v=w-kyO-YpJkE
+4. Introspection (6:34, ISRC USX9P1024611). Spotify: https://open.spotify.com/track/401aahMXQ7LFgJV6T8vltZ. Apple Music: https://music.apple.com/us/album/introspection/409062605?i=409062609
+5. Rainy Slumber (3:45, ISRC USX9P1024612). Spotify: https://open.spotify.com/track/5YkC9bq91GQosDOwT5x5km. Apple Music: https://music.apple.com/us/album/rainy-slumber/409062605?i=409062610
+6. Lost Piano (3:11, ISRC USX9P1024613). Spotify: https://open.spotify.com/track/2qn2r7SUUPzK2np5dqSesF. Apple Music: https://music.apple.com/us/album/lost-piano/409062605?i=409062611
+7. Calm Afterwards (5:49, ISRC USX9P1024614). Spotify: https://open.spotify.com/track/4f3FOB7zgnDrCDfvefJnDb. Apple Music: https://music.apple.com/us/album/calm-afterwards/409062605?i=409062612
+8. Smiling Moment (1:49, ISRC USX9P1024615). Spotify: https://open.spotify.com/track/2J196RdK5j2tk5NA9S43Nc. Apple Music: https://music.apple.com/us/album/smiling-moment/409062605?i=409062613
+9. A Little Dance (3:39, ISRC USX9P1024616). Spotify: https://open.spotify.com/track/2rAlZLbvru9c60X9HwPCUp. Apple Music: https://music.apple.com/us/album/a-little-dance/409062605?i=409062614
+10. One Distant Piano (2:39, ISRC USX9P1024617). Spotify: https://open.spotify.com/track/4sBJH6WC1cyeXy1v0vL11F. Apple Music: https://music.apple.com/us/album/one-distant-piano/409062605?i=409062615
+11. Five Minutes of Calm (5:17, ISRC USX9P1024618). Spotify: https://open.spotify.com/track/16WM5uNsWz4PqsDUWffR4t. Apple Music: https://music.apple.com/us/album/five-minutes-of-calm/409062605?i=409062616. Song page: https://cleancalmpiano.com/five-minutes-of-calm/. YouTube: https://www.youtube.com/watch?v=qQnAl4VfTsQ
+12. Innocence Regained (2:54, ISRC USX9P1024619). Spotify: https://open.spotify.com/track/51ORpo20jDXuqWbkLTXXr9. Apple Music: https://music.apple.com/us/album/innocence-regained/409062605?i=409062617
+13. Misty Breeze (4:36, ISRC USX9P1024620). Spotify: https://open.spotify.com/track/2UsjzMvqoKx70XcX3LLS2H. Apple Music: https://music.apple.com/us/album/misty-breeze/409062605?i=409062618. Song page: https://cleancalmpiano.com/misty-breeze/
+14. The Trembling Question (3:38, ISRC USX9P1024621). Spotify: https://open.spotify.com/track/0ehf5jwBvaGZXJvLVmC0Ay. Apple Music: https://music.apple.com/us/album/the-trembling-question/409062605?i=409062619. Song page: https://cleancalmpiano.com/the-trembling-question/
+
+### Melodic Subtlety
+
+- Site: https://melodicsubtlety.com/
+- Listening moment: For an evening at the desk, with books and notes
+- Date: 2006
+- Spotify: https://open.spotify.com/album/7qFcZNLdry5TB8SFrY4wGS
+- Apple Music: https://music.apple.com/us/album/melodic-subtlety-solo-piano/211036753
+- Amazon Music: https://music.amazon.com/albums/B0012MBXHY
+
+Tracks:
+
+1. Halcyon (3:14, ISRC USX9P0651811). Spotify: https://open.spotify.com/track/63f3kwienzLlNG3Qzx2TIz. Apple Music: https://music.apple.com/us/album/halcyon/211036753?i=211036757. Score: https://lackadaisicalperfection.com/scores/halcyon-chords/
+2. Clarity (4:19, ISRC USX9P0651812). Spotify: https://open.spotify.com/track/5qSivxr5Dnbq4vyu7ChTTE. Apple Music: https://music.apple.com/us/album/clarity/211036753?i=211036758
+3. Obsession (3:27, ISRC USX9P0651813). Spotify: https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI. Apple Music: https://music.apple.com/us/album/obsession/211036753?i=211036760. Score: https://lackadaisicalperfection.com/scores/obsession-chords-g-minor/
+4. Whisper (2:49, ISRC USX9P0651814). Spotify: https://open.spotify.com/track/1JmL6wIYKZpX4WmzweqwJn. Apple Music: https://music.apple.com/us/album/whisper/211036753?i=211036762
+5. Spada (3:08, ISRC USX9P0651815). Spotify: https://open.spotify.com/track/3Lm0NYJaMsojvOFfxjW41g. Apple Music: https://music.apple.com/us/album/spada/211036753?i=211036764
+6. Revelation (2:58, ISRC USX9P0651816). Spotify: https://open.spotify.com/track/66jTWAWUKFFiHhgtqKKbju. Apple Music: https://music.apple.com/us/album/revelation/211036753?i=211036765
+7. Sojourn (2:29, ISRC USX9P0651817). Spotify: https://open.spotify.com/track/5xVZ4BxlpjmBPRVpBi1b4q. Apple Music: https://music.apple.com/us/album/sojourn/211036753?i=211036767
+8. Constellation (4:58, ISRC USX9P0651818). Spotify: https://open.spotify.com/track/4rSX7WfGghj27ysV64hvUE. Apple Music: https://music.apple.com/us/album/constellation/211036753?i=211036769
+9. Domani (2:37, ISRC USX9P0651819). Spotify: https://open.spotify.com/track/4ItoPITDwkoAxawWz0mstb. Apple Music: https://music.apple.com/us/album/domani/211036753?i=211036771
+10. Dream (1:55, ISRC USX9P0651820). Spotify: https://open.spotify.com/track/4yIu6k2VEJ8h16UKHLUGh3. Apple Music: https://music.apple.com/us/album/dream/211036753?i=211036772
+11. Apogee (4:22, ISRC USX9P0651821). Spotify: https://open.spotify.com/track/0GYn3vDctnvVEpVQJKIifG. Apple Music: https://music.apple.com/us/album/apogee/211036753?i=211036775
+12. Atmosphere (3:14, ISRC USX9P0651822). Spotify: https://open.spotify.com/track/266x0m3Y83Yr1kI3BkGXeQ. Apple Music: https://music.apple.com/us/album/atmosphere/211036753?i=211036809
+13. Reine (7:30, ISRC USX9P0651823). Spotify: https://open.spotify.com/track/24iBKU4P1DFzEeMYkQBk8q. Apple Music: https://music.apple.com/us/album/reine/211036753?i=211036811
+
+### Tantalizing Proof
+
+- Site: https://tantalizingproof.com/
+- Listening moment: Piano pieces for a long drive
+- Date: 2009
+- Spotify: https://open.spotify.com/album/173uC2kSkK7W2FkgS00CmB
+- Apple Music: https://music.apple.com/us/album/tantalizing-proof/312989854
+- Amazon Music: https://music.amazon.com/albums/B00270AQC8
+
+Tracks:
+
+1. Transient Preservation (3:46, ISRC USCGJ0961571). Spotify: https://open.spotify.com/track/1NkgwdWbSqWD8kMxBttZxj. Apple Music: https://music.apple.com/us/album/transient-preservation/312989854?i=312989857
+2. Rapturous Pursuit (4:00, ISRC USCGJ0961572). Spotify: https://open.spotify.com/track/2cvCDAlFbsuZjPTIBMhQGX. Apple Music: https://music.apple.com/us/album/rapturous-pursuit/312989854?i=312989858
+3. Whimsical Introspection (3:56, ISRC USCGJ0961573). Spotify: https://open.spotify.com/track/4ethTOvzlKiuzpP1OL7WD6. Apple Music: https://music.apple.com/us/album/whimsical-introspection/312989854?i=312989859
+4. Gregarious Sanctuary (3:08, ISRC USCGJ0961574). Spotify: https://open.spotify.com/track/2Gagivsd2rz27x66V5bQOT. Apple Music: https://music.apple.com/us/album/gregarious-sanctuary/312989854?i=312989860
+5. Beloved Insistence (4:00, ISRC USCGJ0961575). Spotify: https://open.spotify.com/track/3uWxcsBeQDY8sp2iQCwr1D. Apple Music: https://music.apple.com/us/album/beloved-insistence/312989854?i=312989861
+6. Precocious Spontaneity (3:56, ISRC USCGJ0961576). Spotify: https://open.spotify.com/track/45v5V13LQltS7LsZSu8KqH. Apple Music: https://music.apple.com/us/album/precocious-spontaneity/312989854?i=312989862
+7. Phantom Sensibility (3:41, ISRC USCGJ0961577). Spotify: https://open.spotify.com/track/5fNQ6dtGIPxoqf52u4vgfm. Apple Music: https://music.apple.com/us/album/phantom-sensibility/312989854?i=312989863
+8. Magnanimous Sigh (3:09, ISRC USCGJ0961578). Spotify: https://open.spotify.com/track/02iDWGrcIjZb1lOVBowecX. Apple Music: https://music.apple.com/us/album/magnanimous-sigh/312989854?i=312989865
+9. Lavish Persistence (3:14, ISRC USCGJ0961579). Spotify: https://open.spotify.com/track/4ZJlsgil6aibdCNWpFub6O. Apple Music: https://music.apple.com/us/album/lavish-persistence/312989854?i=312989866
+10. Inevitable Despondency (7:09, ISRC USCGJ0961580). Spotify: https://open.spotify.com/track/5z2PlCimsW5Vkfpz6Y8BEC. Apple Music: https://music.apple.com/us/album/inevitable-despondency/312989854?i=312989867
+11. Finessed Spectacle (2:32, ISRC USCGJ0961581). Spotify: https://open.spotify.com/track/0ZzQjZgfZDGULaoGG9QtvJ. Apple Music: https://music.apple.com/us/album/finessed-spectacle/312989854?i=312989868
+12. Curious Aloofness (4:15, ISRC USCGJ0961582). Spotify: https://open.spotify.com/track/6rAUsBu6mGvStQ7530NVFd. Apple Music: https://music.apple.com/us/album/curious-aloofness/312989854?i=312989869
+
+### Smitten with the Muses
+
+- Site: https://smittenwiththemuses.com/
+- Listening moment: Piano pieces for morning coffee
+- Date: 2014
+- Spotify: https://open.spotify.com/album/4dFca0jJcTbgbZEPO2EU0A
+- Apple Music: https://music.apple.com/us/album/smitten-with-the-muses/839652860
+- Amazon Music: https://music.amazon.com/albums/B00IZGE5PM
+
+Tracks:
+
+1. Flowing Spontaneity (4:14, ISRC USCGJ1404991). Spotify: https://open.spotify.com/track/21dwQ5HLPtXQblxA1DOnND. Apple Music: https://music.apple.com/us/album/flowing-spontaneity/839652860?i=839653890. YouTube: https://www.youtube.com/watch?v=dB0G6EzVPGM
+2. Flying Freedom (3:41, ISRC USCGJ1404992). Spotify: https://open.spotify.com/track/7hNzgMVUcRGBy4LD9fwl3A. Apple Music: https://music.apple.com/us/album/flying-freedom/839652860?i=839653892
+3. Beguiling Dance (3:25, ISRC USCGJ1404993). Spotify: https://open.spotify.com/track/5uOLXaDUv6UPCaHBKcd1of. Apple Music: https://music.apple.com/us/album/beguiling-dance/839652860?i=839653893. YouTube: https://www.youtube.com/watch?v=Z0lOZ6r27so
+4. Tranquil Wisdom (2:44, ISRC USCGJ1404994). Spotify: https://open.spotify.com/track/0BMOQDSAEDMewVmkFcCuSI. Apple Music: https://music.apple.com/us/album/tranquil-wisdom/839652860?i=839653894
+5. Pure Intentions (2:35, ISRC USCGJ1404995). Spotify: https://open.spotify.com/track/5v2Z4cwkGfzw1OAO3TG9Cd. Apple Music: https://music.apple.com/us/album/pure-intentions/839652860?i=839653895. YouTube: https://www.youtube.com/watch?v=x8jUt0TPRI0
+6. Searching Truth (2:42, ISRC USCGJ1404996). Spotify: https://open.spotify.com/track/7BXJ8VZhysMLakmw6BhWw8. Apple Music: https://music.apple.com/us/album/searching-truth/839652860?i=839653896
+7. Cautious Belief (3:22, ISRC USCGJ1404997). Spotify: https://open.spotify.com/track/5QL2rXKU42thpjOxISWAnI. Apple Music: https://music.apple.com/us/album/cautious-belief/839652860?i=839653897
+8. Unforgettable Disquiet (2:50, ISRC USCGJ1404998). Spotify: https://open.spotify.com/track/77YeMV3nL4Blc3TnaubWYA. Apple Music: https://music.apple.com/us/album/unforgettable-disquiet/839652860?i=839653898. YouTube: https://www.youtube.com/watch?v=KW3G8lU7xC4
+9. Playful Trek (3:58, ISRC USCGJ1404999). Spotify: https://open.spotify.com/track/10MWIl93o2kNxqdJ2eUHmS. Apple Music: https://music.apple.com/us/album/playful-trek/839652860?i=839653902
+10. Happy Reawakening (3:10, ISRC USCGJ1405000). Spotify: https://open.spotify.com/track/7IB9A8atrwObkOTss15ncA. Apple Music: https://music.apple.com/us/album/happy-reawakening/839652860?i=839653903
+11. Loquacious Daydream (9:47, ISRC USCGJ1405001). Spotify: https://open.spotify.com/track/1qCEXIkpkCxh7wB3SnY9BR. Apple Music: https://music.apple.com/us/album/loquacious-daydream/839652860?i=839653910
+12. Loony Joyfulness (2:02, ISRC USCGJ1405002). Spotify: https://open.spotify.com/track/7oakyG8Nk1g2DSMUSegfGM. Apple Music: https://music.apple.com/us/album/loony-joyfulness/839652860?i=839653911. YouTube: https://www.youtube.com/watch?v=nRtvReUuv8M
+13. Indelible Memory (2:24, ISRC USCGJ1405003). Spotify: https://open.spotify.com/track/7a1USV9PEmeveJjd3LD6w8. Apple Music: https://music.apple.com/us/album/indelible-memory/839652860?i=839653912
+14. Fantastical Present (4:47, ISRC USCGJ1405004). Spotify: https://open.spotify.com/track/4IlGXT1tmw3jZDYkMRqhbQ. Apple Music: https://music.apple.com/us/album/fantastical-present/839652860?i=839653913
+15. Dark Divinity (6:25, ISRC USCGJ1405005). Spotify: https://open.spotify.com/track/1xW6mmmQeT68cc5juPny9c. Apple Music: https://music.apple.com/us/album/dark-divinity/839652860?i=839653914
+16. Pure Freedom (3:16, ISRC USCGJ1405006). Spotify: https://open.spotify.com/track/6xFkKEbuRKmoZU2DZ92cPi. Apple Music: https://music.apple.com/us/album/pure-freedom/839652860?i=839653915
+
+### Where In The World Is Diane
+
+- Site: https://whereintheworldisdiane.com/
+- Listening moment: Piano pieces for travel
+- Date: 2012
+- Spotify: https://open.spotify.com/album/3QGENnD5tWzEkXjthegsV9
+- Apple Music: https://music.apple.com/us/album/where-in-the-world-is-diane/505482468
+- Amazon Music: https://music.amazon.com/albums/B007D8B6XW
+
+Tracks:
+
+1. Bangkok (2:57, ISRC USCGH1280318). Spotify: https://open.spotify.com/track/48fseZj6qGRjahTiCwxy1Z. Apple Music: https://music.apple.com/us/album/bangkok/505482468?i=505482770
+2. Bhutan (3:26, ISRC USCGH1280319). Spotify: https://open.spotify.com/track/4taAFhOTlDMFUzJvQlH77w. Apple Music: https://music.apple.com/us/album/bhutan/505482468?i=505482771
+3. Barbados (3:01, ISRC USCGH1280320). Spotify: https://open.spotify.com/track/4JxAhDmvF6oNNG8Omc8q2m. Apple Music: https://music.apple.com/us/album/barbados/505482468?i=505482772
+4. Vermont (3:37, ISRC USCGH1280321). Spotify: https://open.spotify.com/track/5BKH9ZYaxgvXpcglxSLM4A. Apple Music: https://music.apple.com/us/album/vermont/505482468?i=505482773
+5. Tokyo (3:02, ISRC USCGH1280322). Spotify: https://open.spotify.com/track/0XNJtUOBOcTviYDpKLGHt0. Apple Music: https://music.apple.com/us/album/tokyo/505482468?i=505482774
+6. Teterboro (2:44, ISRC USCGH1280323). Spotify: https://open.spotify.com/track/1LagZYBRRPXwTjdQ2u77XF. Apple Music: https://music.apple.com/us/album/teterboro/505482468?i=505482775
+7. Tanalot (3:48, ISRC USCGH1280324). Spotify: https://open.spotify.com/track/6dfcVDotCCTYTtjiUxxkGK. Apple Music: https://music.apple.com/us/album/tanalot/505482468?i=505482777
+8. Dublin (5:22, ISRC USCGH1280325). Spotify: https://open.spotify.com/track/4NwD7hLdbLS1ZU3RXG3DwP. Apple Music: https://music.apple.com/us/album/dublin/505482468?i=505482778
+9. Luang Prabang (3:50, ISRC USCGH1280326). Spotify: https://open.spotify.com/track/3KmPWO2DDWAoFMxC0VYPfs. Apple Music: https://music.apple.com/us/album/luang-prabang/505482468?i=505482779
+10. New Delhi (1:35, ISRC USCGH1280327). Spotify: https://open.spotify.com/track/75ZGqqXOwVTFgIVbG8QvL7. Apple Music: https://music.apple.com/us/album/new-delhi/505482468?i=505482780
+11. Miami Beach (2:52, ISRC USCGH1280328). Spotify: https://open.spotify.com/track/4TBaRHBFCODTrYe2qP3rEc. Apple Music: https://music.apple.com/us/album/miami-beach/505482468?i=505482781
+12. Maldives (3:56, ISRC USCGH1280329). Spotify: https://open.spotify.com/track/3v8h4L3iqqGSwBypPxiFui. Apple Music: https://music.apple.com/us/album/maldives/505482468?i=505482782
+13. Not Here (3:22, ISRC USCGH1280330). Spotify: https://open.spotify.com/track/6QsnBYyOysVFWJa9Ew8J7Y. Apple Music: https://music.apple.com/us/album/not-here/505482468?i=505482783
+14. Shanghai (3:40, ISRC USCGH1280331). Spotify: https://open.spotify.com/track/4Ceer5u8azzxJHgloAfhl5. Apple Music: https://music.apple.com/us/album/shanghai/505482468?i=505482785
+
+## Scores
+
+Free chord-edition scores: https://lackadaisicalperfection.com/scores/
+Free for personal use, teaching and performing. Not for resale or redistribution.
+
+- Tapestry of Whispers, with chords
+  - Page: https://lackadaisicalperfection.com/scores/tapestry-of-whispers-chords/
+  - PDF: https://lackadaisicalperfection.com/assets/tapestry-of-whispers-chords.pdf
+  - Spotify: https://open.spotify.com/track/5EEBYde0Cn459esR9Kohjn
+  - Apple Music: https://music.apple.com/us/album/tapestry-of-whispers/6820663406?i=6820663407
+- Luminescent Dreams, with chords
+  - Page: https://lackadaisicalperfection.com/scores/luminescent-dreams-chords/
+  - PDF: https://lackadaisicalperfection.com/assets/luminescent-dreams-chords.pdf
+  - Spotify: https://open.spotify.com/track/6Ye477sEzcJg1T6HR0LpRO
+  - Apple Music: https://music.apple.com/us/album/luminescent-dreams/6818323895?i=6818323896
+- Lackadaisical Perfection, Piano Score with Chords
+  - Page: https://lackadaisicalperfection.com/scores/lackadaisical-perfection-chords/
+  - PDF: https://lackadaisicalperfection.com/assets/lackadaisical-perfection-chords.pdf
+  - Spotify: https://open.spotify.com/track/4GvIUbIvx0LIsZ0d3zg9ky
+  - Apple Music: https://music.apple.com/us/album/lackadaisical-perfection/6820767050?i=6820767051
+- Obsession, with chords, G minor
+  - Page: https://lackadaisicalperfection.com/scores/obsession-chords-g-minor/
+  - PDF: https://lackadaisicalperfection.com/assets/obsession-chords-g-minor.pdf
+  - Spotify: https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI
+  - Apple Music: https://music.apple.com/us/album/obsession/211036753?i=211036760
+- Obsession, with chords, transposed to A minor
+  - Page: https://lackadaisicalperfection.com/scores/obsession-chords-a-minor/
+  - PDF: https://lackadaisicalperfection.com/assets/obsession-chords-a-minor.pdf
+  - Spotify: https://open.spotify.com/track/1lBCRmvVNIjltDzYi80JSI
+  - Apple Music: https://music.apple.com/us/album/obsession/211036753?i=211036760
+- Halcyon, with chords
+  - Page: https://lackadaisicalperfection.com/scores/halcyon-chords/
+  - PDF: https://lackadaisicalperfection.com/assets/halcyon-chords.pdf
+  - Spotify: https://open.spotify.com/track/63f3kwienzLlNG3Qzx2TIz
+  - Apple Music: https://music.apple.com/us/album/halcyon/211036753?i=211036757
+- Song of the Grasshopper, with chords
+  - Page: https://lackadaisicalperfection.com/scores/song-of-the-grasshopper-chords/
+  - PDF: https://lackadaisicalperfection.com/assets/song-of-the-grasshopper-chords.pdf
+  - Spotify: https://open.spotify.com/track/5ZTrnzqa8ObsnNG4ccNvoV
+  - Apple Music: https://music.apple.com/us/album/song-of-the-grasshopper/1034879736?i=1034879741
+
+## Also
+
+- Short llms.txt: https://lackadaisicalperfection.com/llms.txt
+- Machine-readable catalog: https://lackadaisicalperfection.com/catalog.json
+- Newsletter: https://lackadaisicalperfection.com/subscribe/
