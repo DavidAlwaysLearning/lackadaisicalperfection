@@ -331,11 +331,21 @@
     { title: "Melodic Subtlety", host: "melodicsubtlety.com", slug: "melodic-subtlety" }
   ];
 
-  function albumIsHere(album) {
+  function isHomePage() {
+    var path = (location.pathname || "/").replace(/index\.html$/i, "");
+    return path === "/" || path === "";
+  }
+
+  function albumMatchesHost(album) {
     var host = (location.hostname || "").replace(/^www\./, "");
     if (host === album.host) return true;
     return (host === "localhost" || host === "127.0.0.1" || host === "") &&
       album.host === "lackadaisicalperfection.com";
+  }
+
+  /* "You're here" only on this album's homepage. On a subpage the same album is a link back to "/". */
+  function albumIsHere(album) {
+    return albumMatchesHost(album) && isHomePage();
   }
 
   var albumsSection = document.createElement("section");
@@ -379,9 +389,13 @@
       item.appendChild(here);
     } else {
       var link = document.createElement("a");
-      link.href = "https://" + album.host + "/";
-      link.target = "_blank";
-      link.rel = "noopener";
+      if (albumMatchesHost(album)) {
+        link.href = "/";
+      } else {
+        link.href = "https://" + album.host + "/";
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
       link.appendChild(img);
       link.appendChild(copy);
       item.appendChild(link);
