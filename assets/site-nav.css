@@ -15,19 +15,18 @@
   top: max(var(--nav-inset), env(safe-area-inset-top, 0px));
   right: max(var(--nav-inset), env(safe-area-inset-right, 0px));
   width: var(--nav-size);
-  height: var(--nav-size);
+  height: auto;
   margin: 0;
   padding: 0;
   border: 0;
-  border-radius: 50%;
-  background: var(--nav-navy);
+  border-radius: 14px;
+  background: transparent;
   cursor: pointer;
-  overflow: hidden;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   -webkit-tap-highlight-color: transparent;
-  box-shadow:
-    0 10px 28px rgba(14, 10, 8, 0.4),
-    0 2px 8px rgba(14, 10, 8, 0.22),
-    0 0 0 1px rgba(224, 178, 74, 0.5);
 }
 
 .nav-toggle img {
@@ -36,29 +35,25 @@
   height: 100%;
   object-fit: cover;
   border-radius: 50%;
+  flex: none;
+  width: var(--nav-size);
+  height: var(--nav-size);
+  background: var(--nav-navy);
+  box-shadow: 0 10px 28px rgba(14, 10, 8, 0.4),
+    0 2px 8px rgba(14, 10, 8, 0.22),
+    0 0 0 1px rgba(224, 178, 74, 0.5);
 }
 
 .nav-toggle::after {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: var(--nav-size);
+  height: var(--nav-size);
   border-radius: 50%;
   pointer-events: none;
   box-shadow: inset 0 0 0 1px rgba(244, 234, 214, 0.22);
-}
-
-.nav-toggle:hover {
-  box-shadow:
-    0 12px 32px rgba(14, 10, 8, 0.46),
-    0 2px 8px rgba(14, 10, 8, 0.24),
-    0 0 0 1px rgba(224, 178, 74, 0.72);
-}
-
-.nav-toggle[aria-expanded="true"] {
-  box-shadow:
-    0 10px 28px rgba(14, 10, 8, 0.4),
-    0 2px 8px rgba(14, 10, 8, 0.22),
-    0 0 0 1px rgba(224, 178, 74, 0.88);
 }
 
 .nav-toggle:focus {
@@ -70,6 +65,40 @@
   outline-offset: 4px;
 }
 
+/* Menu label under the portrait, so visitors can see the photo opens the menu. */
+.nav-toggle:hover img {
+  box-shadow: 0 12px 32px rgba(14, 10, 8, 0.46),
+    0 2px 8px rgba(14, 10, 8, 0.24),
+    0 0 0 1px rgba(224, 178, 74, 0.72);
+}
+
+.nav-toggle[aria-expanded="true"] img {
+  box-shadow: 0 10px 28px rgba(14, 10, 8, 0.4),
+    0 2px 8px rgba(14, 10, 8, 0.22),
+    0 0 0 1px rgba(224, 178, 74, 0.88);
+}
+
+.nav-toggle::before {
+  content: "Menu";
+  order: 1;
+  box-sizing: border-box;
+  margin-top: -7px;
+  position: relative;
+  z-index: 1;
+  padding: 1px 8px 2px;
+  border-radius: 999px;
+  background: rgba(28, 20, 16, 0.94);
+  color: var(--nav-ink);
+  box-shadow: 0 0 0 1px var(--nav-line), 0 2px 6px rgba(0, 0, 0, 0.18);
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 .site-menu {
   position: fixed;
   z-index: 39;
@@ -78,7 +107,7 @@
   width: min(17.5rem, calc(100vw - 28px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
   max-height: calc(100vh - var(--nav-size) - var(--nav-inset) - 36px);
   max-height: calc(100dvh - var(--nav-size) - var(--nav-inset) - 36px - env(safe-area-inset-bottom, 0px));
-  margin: 0;
+  margin: 8px 0 0;
   padding: 0;
   overflow: auto;
   overscroll-behavior: contain;
